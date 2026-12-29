@@ -1,0 +1,151 @@
+{
+ "measured": true,
+ "known_boundaries": false,
+ "coverage": null,
+ "workbook_checked": true,
+ "raw_rows": 2582,
+ "rows": [
+  {
+   "target_RK": 1.0,
+   "span_mT": 0,
+   "edges_T": [
+    3.4703260134074085,
+    4.9575999315407095
+   ],
+   "stored_interval": true,
+   "matches": true,
+   "sheet_rows": [
+    4532,
+    3044
+   ]
+  },
+  {
+   "target_RK": 1.0,
+   "span_mT": 40,
+   "edges_T": [
+    3.466,
+    4.992
+   ],
+   "stored_interval": true,
+   "matches": true,
+   "sheet_rows": [
+    4536,
+    3010
+   ]
+  },
+  {
+   "target_RK": 1.0,
+   "span_mT": 80,
+   "edges_T": [
+    3.483,
+    4.974
+   ],
+   "stored_interval": true,
+   "matches": true,
+   "sheet_rows": [
+    4519,
+    3028
+   ]
+  },
+  {
+   "target_RK": 1.0,
+   "span_mT": 160,
+   "edges_T": [
+    3.518,
+    4.939
+   ],
+   "stored_interval": true,
+   "matches": true,
+   "sheet_rows": [
+    4484,
+    3063
+   ]
+  },
+  {
+   "target_RK": 1.0,
+   "span_mT": 240,
+   "edges_T": [
+    3.554,
+    4.903
+   ],
+   "stored_interval": true,
+   "matches": true,
+   "sheet_rows": [
+    4448,
+    3099
+   ]
+  },
+  {
+   "target_RK": 1.5,
+   "span_mT": 0,
+   "edges_T": [
+    5.984349077327988,
+    6.394080044404347
+   ],
+   "stored_interval": true,
+   "matches": true,
+   "sheet_rows": [
+    2018,
+    1608
+   ]
+  },
+  {
+   "target_RK": 1.5,
+   "span_mT": 40,
+   "edges_T": [
+    6.043,
+    6.413
+   ],
+   "stored_interval": true,
+   "matches": true,
+   "sheet_rows": [
+    1959,
+    1589
+   ]
+  },
+  {
+   "target_RK": 1.5,
+   "span_mT": 80,
+   "edges_T": [
+    6.048,
+    6.401
+   ],
+   "stored_interval": true,
+   "matches": true,
+   "sheet_rows": [
+    1954,
+    1601
+   ]
+  },
+  {
+   "target_RK": 1.5,
+   "span_mT": 160,
+   "edges_T": [
+    6.062,
+    6.375
+   ],
+   "stored_interval": true,
+   "matches": true,
+   "sheet_rows": [
+    1940,
+    1627
+   ]
+  },
+  {
+   "target_RK": 1.5,
+   "span_mT": 240,
+   "edges_T": [
+    6.08,
+    6.348
+   ],
+   "stored_interval": true,
+   "matches": true,
+   "sheet_rows": [
+    1922,
+    1654
+   ]
+  }
+ ],
+ "without_interval": 0,
+ "mismatches": 0
+}

@@ -1,0 +1,7218 @@
+{
+ "simulated": true,
+ "draws": 399,
+ "primary_span_T": 0.36,
+ "tie_T": 1e-09,
+ "controls": [
+  "L1",
+  "L2",
+  "L3",
+  "L4",
+  "L5",
+  "L6",
+  "L7"
+ ],
+ "summary": [
+  {
+   "family": "C1",
+   "method": "fitted",
+   "span_T": 0,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 56,
+     "rate": 0.875,
+     "wilson95": [
+      0.7722543817887005,
+      0.9352775733666955
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 56,
+     "rate": 0.875,
+     "wilson95": [
+      0.7722543817887005,
+      0.9352775733666955
+     ]
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 1,
+    "right_only": 1,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 3.132408057812487,
+    "right": 2.8247580796874616,
+    "width": 3.440256064062496
+   },
+   "error_mT": {
+    "mean": [
+     -0.10373866093751904,
+     -0.105145237500201
+    ],
+    "sd": [
+     0.6726383084139076,
+     0.5961363466464524
+    ],
+    "correlation": 0.3053023498188427,
+    "exact": 0
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": true,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": true
+    },
+    "width": {
+     "availability": true,
+     "coverage": true,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": true
+    }
+   }
+  },
+  {
+   "family": "C1",
+   "method": "fitted",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 0.2727697921874814,
+    "right": 7.757412848437491,
+    "width": 7.7540205765625005
+   },
+   "error_mT": {
+    "mean": [
+     0.0,
+     0.36478002343750404
+    ],
+    "sd": [
+     0.0,
+     3.9211760660696195
+    ],
+    "correlation": null,
+    "exact": 54
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    }
+   }
+  },
+  {
+   "family": "C1",
+   "method": "blocks",
+   "span_T": 0,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 61,
+     "rate": 0.953125,
+     "wilson95": [
+      0.8710034625990631,
+      0.983930983213707
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 61,
+     "rate": 0.953125,
+     "wilson95": [
+      0.8710034625990631,
+      0.983930983213707
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 56,
+     "rate": 0.875,
+     "wilson95": [
+      0.7722543817887005,
+      0.9352775733666955
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 56,
+     "rate": 0.875,
+     "wilson95": [
+      0.7722543817887005,
+      0.9352775733666955
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 2,
+    "right_only": 1,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 2.729068020312475,
+    "right": 2.4890602718750445,
+    "width": 3.0245820468750018
+   },
+   "error_mT": {
+    "mean": [
+     -0.10373866093751904,
+     -0.105145237500201
+    ],
+    "sd": [
+     0.6726383084139076,
+     0.5961363466464524
+    ],
+    "correlation": 0.3053023498188427,
+    "exact": 0
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": true,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": true
+    },
+    "width": {
+     "availability": true,
+     "coverage": true,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": true
+    }
+   }
+  },
+  {
+   "family": "C1",
+   "method": "blocks",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 0.10128502187497362,
+    "right": 6.484703209375018,
+    "width": 6.484703206250002
+   },
+   "error_mT": {
+    "mean": [
+     0.0,
+     0.36478002343750404
+    ],
+    "sd": [
+     0.0,
+     3.9211760660696195
+    ],
+    "correlation": null,
+    "exact": 54
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    }
+   }
+  },
+  {
+   "family": "C2",
+   "method": "fitted",
+   "span_T": 0,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 19.127459560937506,
+    "right": 12.988817031249974,
+    "width": 18.518662715625005
+   },
+   "error_mT": {
+    "mean": [
+     -0.43944920781269925,
+     -0.058958850000075114
+    ],
+    "sd": [
+     2.361419148032281,
+     1.631016484132699
+    ],
+    "correlation": 0.18441065584386152,
+    "exact": 0
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    }
+   }
+  },
+  {
+   "family": "C2",
+   "method": "fitted",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 39.174798364062475,
+    "right": 29.95709999062501,
+    "width": 37.158035845312504
+   },
+   "error_mT": {
+    "mean": [
+     -0.6771217984374993,
+     -0.8627237531250095
+    ],
+    "sd": [
+     3.4839031418797934,
+     4.045719291633829
+    ],
+    "correlation": -0.25029144092144473,
+    "exact": 53
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    }
+   }
+  },
+  {
+   "family": "C2",
+   "method": "blocks",
+   "span_T": 0,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 59,
+     "rate": 0.921875,
+     "wilson95": [
+      0.8298046264583709,
+      0.9661688230914496
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 59,
+     "rate": 0.921875,
+     "wilson95": [
+      0.8298046264583709,
+      0.9661688230914496
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 59,
+     "rate": 0.921875,
+     "wilson95": [
+      0.8298046264583709,
+      0.9661688230914496
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 59,
+     "rate": 0.921875,
+     "wilson95": [
+      0.8298046264583709,
+      0.9661688230914496
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 56,
+     "rate": 0.875,
+     "wilson95": [
+      0.7722543817887005,
+      0.9352775733666955
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 56,
+     "rate": 0.875,
+     "wilson95": [
+      0.7722543817887005,
+      0.9352775733666955
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 2,
+    "right_only": 3,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 9.990567957812495,
+    "right": 6.484343096874998,
+    "width": 9.769029628125004
+   },
+   "error_mT": {
+    "mean": [
+     -0.43944920781269925,
+     -0.058958850000075114
+    ],
+    "sd": [
+     2.361419148032281,
+     1.631016484132699
+    ],
+    "correlation": 0.18441065584386152,
+    "exact": 0
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": true,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": true
+    },
+    "width": {
+     "availability": true,
+     "coverage": true,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": true
+    }
+   }
+  },
+  {
+   "family": "C2",
+   "method": "blocks",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 1,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 24.962656460937495,
+    "right": 18.39561440312498,
+    "width": 24.134810532812494
+   },
+   "error_mT": {
+    "mean": [
+     -0.6771217984374993,
+     -0.8627237531250095
+    ],
+    "sd": [
+     3.4839031418797934,
+     4.045719291633829
+    ],
+    "correlation": -0.25029144092144473,
+    "exact": 53
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    }
+   }
+  },
+  {
+   "family": "C3",
+   "method": "fitted",
+   "span_T": 0,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 61,
+     "rate": 0.953125,
+     "wilson95": [
+      0.8710034625990631,
+      0.983930983213707
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 61,
+     "rate": 0.953125,
+     "wilson95": [
+      0.8710034625990631,
+      0.983930983213707
+     ]
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 1,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 12.407440757812465,
+    "right": 11.533579842187482,
+    "width": 13.739540860937494
+   },
+   "error_mT": {
+    "mean": [
+     0.8051740796873387,
+     0.4976149140624512
+    ],
+    "sd": [
+     2.0229591282604327,
+     2.518377036731424
+    ],
+    "correlation": 0.18697226629510272,
+    "exact": 0
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    }
+   }
+  },
+  {
+   "family": "C3",
+   "method": "fitted",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 60,
+     "rate": 0.9375,
+     "wilson95": [
+      0.8500251490779133,
+      0.9754287986033819
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 60,
+     "rate": 0.9375,
+     "wilson95": [
+      0.8500251490779133,
+      0.9754287986033819
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 60,
+     "rate": 0.9375,
+     "wilson95": [
+      0.8500251490779133,
+      0.9754287986033819
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 60,
+     "rate": 0.9375,
+     "wilson95": [
+      0.8500251490779133,
+      0.9754287986033819
+     ]
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 1,
+    "right_only": 3,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 37.355967546875,
+    "right": 24.394371121875018,
+    "width": 34.95894810468749
+   },
+   "error_mT": {
+    "mean": [
+     1.8445504187499933,
+     1.0954800687500017
+    ],
+    "sd": [
+     8.402874073809755,
+     4.343157779544774
+    ],
+    "correlation": -0.3121083313710105,
+    "exact": 35
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": true,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": true
+    },
+    "width": {
+     "availability": true,
+     "coverage": true,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": true
+    }
+   }
+  },
+  {
+   "family": "C3",
+   "method": "blocks",
+   "span_T": 0,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 58,
+     "rate": 0.90625,
+     "wilson95": [
+      0.810171204003544,
+      0.9563217474148016
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 58,
+     "rate": 0.90625,
+     "wilson95": [
+      0.810171204003544,
+      0.9563217474148016
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 59,
+     "rate": 0.921875,
+     "wilson95": [
+      0.8298046264583709,
+      0.9661688230914496
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 59,
+     "rate": 0.921875,
+     "wilson95": [
+      0.8298046264583709,
+      0.9661688230914496
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 54,
+     "rate": 0.84375,
+     "wilson95": [
+      0.7357193822745122,
+      0.912851576617934
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 54,
+     "rate": 0.84375,
+     "wilson95": [
+      0.7357193822745122,
+      0.912851576617934
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 2,
+    "right_only": 3,
+    "both": 1
+   },
+   "mean_length_mT": {
+    "left": 9.130313703124926,
+    "right": 8.604979601562508,
+    "width": 9.908917806250006
+   },
+   "error_mT": {
+    "mean": [
+     0.8051740796873387,
+     0.4976149140624512
+    ],
+    "sd": [
+     2.0229591282604327,
+     2.518377036731424
+    ],
+    "correlation": 0.18697226629510272,
+    "exact": 0
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": true,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": true
+    }
+   }
+  },
+  {
+   "family": "C3",
+   "method": "blocks",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 60,
+     "rate": 0.9375,
+     "wilson95": [
+      0.8500251490779133,
+      0.9754287986033819
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 60,
+     "rate": 0.9375,
+     "wilson95": [
+      0.8500251490779133,
+      0.9754287986033819
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 61,
+     "rate": 0.953125,
+     "wilson95": [
+      0.8710034625990631,
+      0.983930983213707
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 61,
+     "rate": 0.953125,
+     "wilson95": [
+      0.8710034625990631,
+      0.983930983213707
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 1,
+    "right_only": 3,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 29.29765023749998,
+    "right": 17.143287451562507,
+    "width": 27.84788106562499
+   },
+   "error_mT": {
+    "mean": [
+     1.8445504187499933,
+     1.0954800687500017
+    ],
+    "sd": [
+     8.402874073809755,
+     4.343157779544774
+    ],
+    "correlation": -0.3121083313710105,
+    "exact": 35
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": true,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": true
+    },
+    "width": {
+     "availability": true,
+     "coverage": true,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": true
+    }
+   }
+  },
+  {
+   "family": "C4",
+   "method": "fitted",
+   "span_T": 0,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 58,
+     "rate": 0.90625,
+     "wilson95": [
+      0.810171204003544,
+      0.9563217474148016
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 58,
+     "rate": 0.90625,
+     "wilson95": [
+      0.810171204003544,
+      0.9563217474148016
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 61,
+     "rate": 0.953125,
+     "wilson95": [
+      0.8710034625990631,
+      0.983930983213707
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 61,
+     "rate": 0.953125,
+     "wilson95": [
+      0.8710034625990631,
+      0.983930983213707
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 55,
+     "rate": 0.859375,
+     "wilson95": [
+      0.7538371825842297,
+      0.9242142744396914
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 55,
+     "rate": 0.859375,
+     "wilson95": [
+      0.7538371825842297,
+      0.9242142744396914
+     ]
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 58,
+     "rate": 0.90625,
+     "wilson95": [
+      0.810171204003544,
+      0.9563217474148016
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 58,
+     "rate": 0.90625,
+     "wilson95": [
+      0.810171204003544,
+      0.9563217474148016
+     ]
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 6,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 21.694121482812477,
+    "right": 16.63534763281249,
+    "width": 21.56449508437501
+   },
+   "error_mT": {
+    "mean": [
+     -0.25438918749980804,
+     -0.22878885937504395
+    ],
+    "sd": [
+     2.101771086700323,
+     4.210540563677049
+    ],
+    "correlation": 0.2651894173043555,
+    "exact": 0
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": true,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": true
+    }
+   }
+  },
+  {
+   "family": "C4",
+   "method": "fitted",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 1,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 41.577031234375006,
+    "right": 36.36804594218752,
+    "width": 45.79353750468749
+   },
+   "error_mT": {
+    "mean": [
+     2.46920882031252,
+     -0.0023259734375086216
+    ],
+    "sd": [
+     6.499832736659341,
+     6.710046960380807
+    ],
+    "correlation": -0.08799416022196993,
+    "exact": 32
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": true,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": true
+    }
+   }
+  },
+  {
+   "family": "C4",
+   "method": "blocks",
+   "span_T": 0,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 44,
+     "rate": 0.6875,
+     "wilson95": [
+      0.5660766429725185,
+      0.7876893346051795
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 44,
+     "rate": 0.6875,
+     "wilson95": [
+      0.5660766429725185,
+      0.7876893346051795
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 55,
+     "rate": 0.859375,
+     "wilson95": [
+      0.7538371825842297,
+      0.9242142744396914
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 55,
+     "rate": 0.859375,
+     "wilson95": [
+      0.7538371825842297,
+      0.9242142744396914
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 40,
+     "rate": 0.625,
+     "wilson95": [
+      0.502503786840045,
+      0.7333401982117536
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 40,
+     "rate": 0.625,
+     "wilson95": [
+      0.502503786840045,
+      0.7333401982117536
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 20,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 13.240677118749982,
+    "right": 10.041232817187467,
+    "width": 13.169615398437498
+   },
+   "error_mT": {
+    "mean": [
+     -0.25438918749980804,
+     -0.22878885937504395
+    ],
+    "sd": [
+     2.101771086700323,
+     4.210540563677049
+    ],
+    "correlation": 0.2651894173043555,
+    "exact": 0
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": false,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": false,
+     "nominal": false,
+     "false_detections": true,
+     "recommended": false
+    }
+   }
+  },
+  {
+   "family": "C4",
+   "method": "blocks",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 62,
+     "rate": 0.96875,
+     "wilson95": [
+      0.8930270822904169,
+      0.9913878616538281
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 1,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 33.36467088125002,
+    "right": 27.69464805624997,
+    "width": 33.623146440625
+   },
+   "error_mT": {
+    "mean": [
+     2.46920882031252,
+     -0.0023259734375086216
+    ],
+    "sd": [
+     6.499832736659341,
+     6.710046960380807
+    ],
+    "correlation": -0.08799416022196993,
+    "exact": 32
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": true,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": true
+    }
+   }
+  },
+  {
+   "family": "C5",
+   "method": "fitted",
+   "span_T": 0,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 53,
+     "rate": 0.828125,
+     "wilson95": [
+      0.7178678837734179,
+      0.9012225769875536
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 53,
+     "rate": 0.828125,
+     "wilson95": [
+      0.7178678837734179,
+      0.9012225769875536
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 58,
+     "rate": 0.90625,
+     "wilson95": [
+      0.810171204003544,
+      0.9563217474148016
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 58,
+     "rate": 0.90625,
+     "wilson95": [
+      0.810171204003544,
+      0.9563217474148016
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 45,
+     "rate": 0.703125,
+     "wilson95": [
+      0.5822979889645707,
+      0.8009484867446022
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 45,
+     "rate": 0.703125,
+     "wilson95": [
+      0.5822979889645707,
+      0.8009484867446022
+     ]
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 53,
+     "rate": 0.828125,
+     "wilson95": [
+      0.7178678837734179,
+      0.9012225769875536
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 53,
+     "rate": 0.828125,
+     "wilson95": [
+      0.7178678837734179,
+      0.9012225769875536
+     ]
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 64,
+     "count": 57,
+     "rate": 0.890625,
+     "wilson95": [
+      0.7910135867310387,
+      0.945998866555832
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 57,
+     "rate": 0.890625,
+     "wilson95": [
+      0.7910135867310387,
+      0.945998866555832
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 7,
+    "right_only": 2,
+    "both": 2
+   },
+   "mean_length_mT": {
+    "left": 46.27630957656252,
+    "right": 38.706908084375,
+    "width": 47.809540942187496
+   },
+   "error_mT": {
+    "mean": [
+     3.7687843578126534,
+     1.0983102859373552
+    ],
+    "sd": [
+     12.992973456557701,
+     8.987541790008484
+    ],
+    "correlation": 0.27920412134699746,
+    "exact": 0
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": false,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    }
+   }
+  },
+  {
+   "family": "C5",
+   "method": "fitted",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 57,
+     "rate": 0.890625,
+     "wilson95": [
+      0.7910135867310387,
+      0.945998866555832
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 57,
+     "rate": 0.890625,
+     "wilson95": [
+      0.7910135867310387,
+      0.945998866555832
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 61,
+     "rate": 0.953125,
+     "wilson95": [
+      0.8710034625990631,
+      0.983930983213707
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 61,
+     "rate": 0.953125,
+     "wilson95": [
+      0.8710034625990631,
+      0.983930983213707
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 61,
+     "rate": 0.953125,
+     "wilson95": [
+      0.8710034625990631,
+      0.983930983213707
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 61,
+     "rate": 0.953125,
+     "wilson95": [
+      0.8710034625990631,
+      0.983930983213707
+     ]
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 57,
+     "rate": 0.890625,
+     "wilson95": [
+      0.7910135867310387,
+      0.945998866555832
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 57,
+     "rate": 0.890625,
+     "wilson95": [
+      0.7910135867310387,
+      0.945998866555832
+     ]
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 64,
+     "count": 61,
+     "rate": 0.953125,
+     "wilson95": [
+      0.8710034625990631,
+      0.983930983213707
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 61,
+     "rate": 0.953125,
+     "wilson95": [
+      0.8710034625990631,
+      0.983930983213707
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 3,
+    "right_only": 4,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 58.69516009687498,
+    "right": 51.993283509375026,
+    "width": 66.15204076093751
+   },
+   "error_mT": {
+    "mean": [
+     -0.7316149953125111,
+     2.6936238828124894
+    ],
+    "sd": [
+     14.753361314454512,
+     11.014116577779635
+    ],
+    "correlation": 0.0669690850787342,
+    "exact": 9
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": false,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": true,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": true
+    }
+   }
+  },
+  {
+   "family": "C5",
+   "method": "blocks",
+   "span_T": 0,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 37,
+     "rate": 0.578125,
+     "wilson95": [
+      0.456100315400829,
+      0.6913021752565451
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 37,
+     "rate": 0.578125,
+     "wilson95": [
+      0.456100315400829,
+      0.6913021752565451
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 48,
+     "rate": 0.75,
+     "wilson95": [
+      0.631837235413303,
+      0.8398507346902941
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 48,
+     "rate": 0.75,
+     "wilson95": [
+      0.631837235413303,
+      0.8398507346902941
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 32,
+     "rate": 0.5,
+     "wilson95": [
+      0.3810209474394701,
+      0.6189790525605299
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 32,
+     "rate": 0.5,
+     "wilson95": [
+      0.3810209474394701,
+      0.6189790525605299
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 16,
+    "right_only": 5,
+    "both": 6
+   },
+   "mean_length_mT": {
+    "left": 29.680886487499965,
+    "right": 24.627193490624983,
+    "width": 31.419731778125
+   },
+   "error_mT": {
+    "mean": [
+     3.7687843578126534,
+     1.0983102859373552
+    ],
+    "sd": [
+     12.992973456557701,
+     8.987541790008484
+    ],
+    "correlation": 0.27920412134699746,
+    "exact": 0
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": false,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": false,
+     "nominal": false,
+     "false_detections": true,
+     "recommended": false
+    }
+   }
+  },
+  {
+   "family": "C5",
+   "method": "blocks",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 55,
+     "rate": 0.859375,
+     "wilson95": [
+      0.7538371825842297,
+      0.9242142744396914
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 55,
+     "rate": 0.859375,
+     "wilson95": [
+      0.7538371825842297,
+      0.9242142744396914
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 59,
+     "rate": 0.921875,
+     "wilson95": [
+      0.8298046264583709,
+      0.9661688230914496
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 59,
+     "rate": 0.921875,
+     "wilson95": [
+      0.8298046264583709,
+      0.9661688230914496
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 58,
+     "rate": 0.90625,
+     "wilson95": [
+      0.810171204003544,
+      0.9563217474148016
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 58,
+     "rate": 0.90625,
+     "wilson95": [
+      0.810171204003544,
+      0.9563217474148016
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 5,
+    "right_only": 3,
+    "both": 1
+   },
+   "mean_length_mT": {
+    "left": 43.03921674687501,
+    "right": 39.045695990625006,
+    "width": 52.61865396875001
+   },
+   "error_mT": {
+    "mean": [
+     -0.7316149953125111,
+     2.6936238828124894
+    ],
+    "sd": [
+     14.753361314454512,
+     11.014116577779635
+    ],
+    "correlation": 0.0669690850787342,
+    "exact": 9
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": false,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": true,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": true
+    }
+   }
+  },
+  {
+   "family": "C6",
+   "method": "fitted",
+   "span_T": 0,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 33,
+     "rate": 0.515625,
+     "wilson95": [
+      0.39581601478580125,
+      0.6336644833456737
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 33,
+     "rate": 0.515625,
+     "wilson95": [
+      0.39581601478580125,
+      0.6336644833456737
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 38,
+     "rate": 0.59375,
+     "wilson95": [
+      0.4714520812860451,
+      0.7054309075028039
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 38,
+     "rate": 0.59375,
+     "wilson95": [
+      0.4714520812860451,
+      0.7054309075028039
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 25,
+     "rate": 0.390625,
+     "wilson95": [
+      0.2805556918824008,
+      0.5130808211972754
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 25,
+     "rate": 0.390625,
+     "wilson95": [
+      0.2805556918824008,
+      0.5130808211972754
+     ]
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 33,
+     "rate": 0.515625,
+     "wilson95": [
+      0.39581601478580125,
+      0.6336644833456737
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 33,
+     "rate": 0.515625,
+     "wilson95": [
+      0.39581601478580125,
+      0.6336644833456737
+     ]
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 64,
+     "count": 40,
+     "rate": 0.625,
+     "wilson95": [
+      0.502503786840045,
+      0.7333401982117536
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 40,
+     "rate": 0.625,
+     "wilson95": [
+      0.502503786840045,
+      0.7333401982117536
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 8,
+    "right_only": 19,
+    "both": 4
+   },
+   "mean_length_mT": {
+    "left": 16.248032264062452,
+    "right": 14.192833237500007,
+    "width": 16.834477903125013
+   },
+   "error_mT": {
+    "mean": [
+     0.16178649218762797,
+     -0.7298966812498904
+    ],
+    "sd": [
+     6.174339135004178,
+     6.701722518447119
+    ],
+    "correlation": -0.0032704009516048645,
+    "exact": 0
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": false,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": false,
+     "nominal": false,
+     "false_detections": true,
+     "recommended": false
+    }
+   }
+  },
+  {
+   "family": "C6",
+   "method": "fitted",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 58,
+     "rate": 0.90625,
+     "wilson95": [
+      0.810171204003544,
+      0.9563217474148016
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 58,
+     "rate": 0.90625,
+     "wilson95": [
+      0.810171204003544,
+      0.9563217474148016
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 60,
+     "rate": 0.9375,
+     "wilson95": [
+      0.8500251490779133,
+      0.9754287986033819
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 60,
+     "rate": 0.9375,
+     "wilson95": [
+      0.8500251490779133,
+      0.9754287986033819
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 60,
+     "rate": 0.9375,
+     "wilson95": [
+      0.8500251490779133,
+      0.9754287986033819
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 60,
+     "rate": 0.9375,
+     "wilson95": [
+      0.8500251490779133,
+      0.9754287986033819
+     ]
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 58,
+     "rate": 0.90625,
+     "wilson95": [
+      0.810171204003544,
+      0.9563217474148016
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 58,
+     "rate": 0.90625,
+     "wilson95": [
+      0.810171204003544,
+      0.9563217474148016
+     ]
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 64,
+     "count": 60,
+     "rate": 0.9375,
+     "wilson95": [
+      0.8500251490779133,
+      0.9754287986033819
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 60,
+     "rate": 0.9375,
+     "wilson95": [
+      0.8500251490779133,
+      0.9754287986033819
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 1,
+    "right_only": 5,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 35.213805148437515,
+    "right": 31.833922057812472,
+    "width": 37.60550915
+   },
+   "error_mT": {
+    "mean": [
+     -1.0431974234375163,
+     2.906579214062517
+    ],
+    "sd": [
+     8.501684299588975,
+     7.873195620224288
+    ],
+    "correlation": 0.25175784489713643,
+    "exact": 20
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": true,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": true
+    }
+   }
+  },
+  {
+   "family": "C6",
+   "method": "blocks",
+   "span_T": 0,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 21,
+     "rate": 0.328125,
+     "wilson95": [
+      0.22570557904469185,
+      0.45000894150908505
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 21,
+     "rate": 0.328125,
+     "wilson95": [
+      0.22570557904469185,
+      0.45000894150908505
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 30,
+     "rate": 0.46875,
+     "wilson95": [
+      0.35175987425176036,
+      0.5892791294852899
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 30,
+     "rate": 0.46875,
+     "wilson95": [
+      0.35175987425176036,
+      0.5892791294852899
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 17,
+     "rate": 0.265625,
+     "wilson95": [
+      0.17296379074222612,
+      0.38482873728565137
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 17,
+     "rate": 0.265625,
+     "wilson95": [
+      0.17296379074222612,
+      0.38482873728565137
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 12,
+    "right_only": 22,
+    "both": 9
+   },
+   "mean_length_mT": {
+    "left": 10.936206643749994,
+    "right": 9.474754815624985,
+    "width": 11.6194670265625
+   },
+   "error_mT": {
+    "mean": [
+     0.16178649218762797,
+     -0.7298966812498904
+    ],
+    "sd": [
+     6.174339135004178,
+     6.701722518447119
+    ],
+    "correlation": -0.0032704009516048645,
+    "exact": 0
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": false,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": false,
+     "nominal": false,
+     "false_detections": true,
+     "recommended": false
+    }
+   }
+  },
+  {
+   "family": "C6",
+   "method": "blocks",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 56,
+     "rate": 0.875,
+     "wilson95": [
+      0.7722543817887005,
+      0.9352775733666955
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 56,
+     "rate": 0.875,
+     "wilson95": [
+      0.7722543817887005,
+      0.9352775733666955
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 60,
+     "rate": 0.9375,
+     "wilson95": [
+      0.8500251490779133,
+      0.9754287986033819
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 60,
+     "rate": 0.9375,
+     "wilson95": [
+      0.8500251490779133,
+      0.9754287986033819
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 58,
+     "rate": 0.90625,
+     "wilson95": [
+      0.810171204003544,
+      0.9563217474148016
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 58,
+     "rate": 0.90625,
+     "wilson95": [
+      0.810171204003544,
+      0.9563217474148016
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 2,
+    "right_only": 6,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 27.8695652046875,
+    "right": 26.953070982812502,
+    "width": 29.5984069625
+   },
+   "error_mT": {
+    "mean": [
+     -1.0431974234375163,
+     2.906579214062517
+    ],
+    "sd": [
+     8.501684299588975,
+     7.873195620224288
+    ],
+    "correlation": 0.25175784489713643,
+    "exact": 20
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": false,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": true,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": true
+    }
+   }
+  },
+  {
+   "family": "C7",
+   "method": "fitted",
+   "span_T": 0,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 56,
+    "rate": 0.875,
+    "wilson95": [
+     0.7722543817887005,
+     0.9352775733666955
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 8,
+    "no estimate": 0,
+    "few resamples": 56
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "C7",
+   "method": "fitted",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 52,
+    "rate": 0.8125,
+    "wilson95": [
+     0.7002563943589847,
+     0.8893535682705119
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 8,
+    "no estimate": 7,
+    "few resamples": 49
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.05662405979280534
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.05662405979280534
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.05662405979280534
+     ]
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.05662405979280534
+     ]
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 0,
+     "rate": 0.0,
+     "wilson95": [
+      0.0,
+      0.05662405979280534
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   },
+   "error_mT": {
+    "mean": [
+     42.08217552307689,
+     -40.948826236538444
+    ],
+    "sd": [
+     78.5076940035285,
+     84.22325645037289
+    ],
+    "correlation": 0.24149098765925192,
+    "exact": 1
+   },
+   "decision": {
+    "joint": {
+     "availability": false,
+     "coverage": false,
+     "nominal": false,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": false,
+     "coverage": false,
+     "nominal": false,
+     "false_detections": true,
+     "recommended": false
+    }
+   }
+  },
+  {
+   "family": "C7",
+   "method": "blocks",
+   "span_T": 0,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 56,
+    "rate": 0.875,
+    "wilson95": [
+     0.7722543817887005,
+     0.9352775733666955
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 50,
+    "rate": 0.78125,
+    "wilson95": [
+     0.6656721604337418,
+     0.8649768059328052
+    ]
+   },
+   "unavailable": {
+    "no fit": 8,
+    "no estimate": 0,
+    "few resamples": 6
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 110.307365478,
+    "right": 88.70127760999996,
+    "width": 110.65401855400002
+   }
+  },
+  {
+   "family": "C7",
+   "method": "blocks",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 52,
+    "rate": 0.8125,
+    "wilson95": [
+     0.7002563943589847,
+     0.8893535682705119
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 46,
+    "rate": 0.71875,
+    "wilson95": [
+     0.5986606971779259,
+     0.8140662766627217
+    ]
+   },
+   "unavailable": {
+    "no fit": 8,
+    "no estimate": 7,
+    "few resamples": 3
+   },
+   "joint": {
+    "given_interval": {
+     "n": 46,
+     "count": 41,
+     "rate": 0.8913043478260869,
+     "wilson95": [
+      0.7696217135574916,
+      0.9526685414190106
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 41,
+     "rate": 0.640625,
+     "wilson95": [
+      0.518208506097791,
+      0.7471159770854825
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 46,
+     "count": 40,
+     "rate": 0.8695652173913043,
+     "wilson95": [
+      0.74334142220927,
+      0.9388215963796489
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 40,
+     "rate": 0.625,
+     "wilson95": [
+      0.502503786840045,
+      0.7333401982117536
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 46,
+     "count": 46,
+     "rate": 1.0,
+     "wilson95": [
+      0.9229264369144198,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 46,
+     "rate": 0.71875,
+     "wilson95": [
+      0.5986606971779259,
+      0.8140662766627217
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 3,
+    "right_only": 2,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 425.16583994130445,
+    "right": 416.5487378173912,
+    "width": 419.12304911739136
+   },
+   "error_mT": {
+    "mean": [
+     42.08217552307689,
+     -40.948826236538444
+    ],
+    "sd": [
+     78.5076940035285,
+     84.22325645037289
+    ],
+    "correlation": 0.24149098765925192,
+    "exact": 1
+   },
+   "decision": {
+    "joint": {
+     "availability": false,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": false,
+     "coverage": false,
+     "nominal": false,
+     "false_detections": true,
+     "recommended": false
+    }
+   }
+  },
+  {
+   "family": "L1",
+   "method": "fitted",
+   "span_T": 0,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L1",
+   "method": "fitted",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L1",
+   "method": "blocks",
+   "span_T": 0,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L1",
+   "method": "blocks",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L2",
+   "method": "fitted",
+   "span_T": 0,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L2",
+   "method": "fitted",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L2",
+   "method": "blocks",
+   "span_T": 0,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L2",
+   "method": "blocks",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L3",
+   "method": "fitted",
+   "span_T": 0,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L3",
+   "method": "fitted",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L3",
+   "method": "blocks",
+   "span_T": 0,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L3",
+   "method": "blocks",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L4",
+   "method": "fitted",
+   "span_T": 0,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L4",
+   "method": "fitted",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L4",
+   "method": "blocks",
+   "span_T": 0,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L4",
+   "method": "blocks",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L5",
+   "method": "fitted",
+   "span_T": 0,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L5",
+   "method": "fitted",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L5",
+   "method": "blocks",
+   "span_T": 0,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L5",
+   "method": "blocks",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L6",
+   "method": "fitted",
+   "span_T": 0,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L6",
+   "method": "fitted",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L6",
+   "method": "blocks",
+   "span_T": 0,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L6",
+   "method": "blocks",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L7",
+   "method": "fitted",
+   "span_T": 0,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L7",
+   "method": "fitted",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L7",
+   "method": "blocks",
+   "span_T": 0,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "L7",
+   "method": "blocks",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 0,
+    "rate": 0.0,
+    "wilson95": [
+     0.0,
+     0.05662405979280534
+    ]
+   },
+   "unavailable": {
+    "no fit": 64,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": null,
+    "right": null,
+    "width": null
+   }
+  },
+  {
+   "family": "R1",
+   "method": "fitted",
+   "span_T": 0,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 155.96262970000004,
+    "right": 105.224886375,
+    "width": 150.407447253125
+   }
+  },
+  {
+   "family": "R1",
+   "method": "fitted",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "mixed_joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "mixed_width": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 170.37784441718748,
+    "right": 134.23539152656247,
+    "width": 169.2931105703125
+   },
+   "error_mT": {
+    "mean": [
+     -3.0096479046875024,
+     -3.832944600000006
+    ],
+    "sd": [
+     7.954691771878863,
+     7.071408572815242
+    ],
+    "correlation": -0.2510464739002681,
+    "exact": 25
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    }
+   }
+  },
+  {
+   "family": "R1",
+   "method": "blocks",
+   "span_T": 0,
+   "n": 64,
+   "targets": 0,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    },
+    "all_traces": {
+     "n": 0,
+     "count": 0,
+     "rate": null,
+     "wilson95": null
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 34.09400032812503,
+    "right": 23.428995739062525,
+    "width": 32.6090026078125
+   }
+  },
+  {
+   "family": "R1",
+   "method": "blocks",
+   "span_T": 0.36,
+   "n": 64,
+   "targets": 64,
+   "estimates": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "intervals": {
+    "n": 64,
+    "count": 64,
+    "rate": 1.0,
+    "wilson95": [
+     0.9433759402071946,
+     1.0
+    ]
+   },
+   "unavailable": {
+    "no fit": 0,
+    "no estimate": 0,
+    "few resamples": 0
+   },
+   "joint": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "width": {
+    "given_interval": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 64,
+     "rate": 1.0,
+     "wilson95": [
+      0.9433759402071946,
+      1.0
+     ]
+    }
+   },
+   "separate": {
+    "given_interval": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    },
+    "all_traces": {
+     "n": 64,
+     "count": 63,
+     "rate": 0.984375,
+     "wilson95": [
+      0.9166589839990573,
+      0.9972364580766624
+     ]
+    }
+   },
+   "misses": {
+    "left_only": 0,
+    "right_only": 0,
+    "both": 0
+   },
+   "mean_length_mT": {
+    "left": 58.24569485624999,
+    "right": 47.77857713750005,
+    "width": 62.4784110109375
+   },
+   "error_mT": {
+    "mean": [
+     -3.0096479046875024,
+     -3.832944600000006
+    ],
+    "sd": [
+     7.954691771878863,
+     7.071408572815242
+    ],
+    "correlation": -0.2510464739002681,
+    "exact": 25
+   },
+   "decision": {
+    "joint": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    },
+    "width": {
+     "availability": true,
+     "coverage": false,
+     "nominal": true,
+     "false_detections": true,
+     "recommended": false
+    }
+   }
+  }
+ ]
+}

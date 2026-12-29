@@ -1,0 +1,3597 @@
+{
+  "protocol": "PROTOCOL.md",
+  "draws": 99,
+  "bootstrap_seeds": [
+    "100000 + seed",
+    "200000 + seed"
+  ],
+  "reference": "clean threshold on same grid for local rule, planted hinge for segmented fit",
+  "summary": {
+    "primary": [
+      {
+        "estimator": "segmented_corner",
+        "width_T": 0,
+        "n": 200,
+        "estimates": 200,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "sharp",
+        "left": {
+          "reference_bias_mT": 0.2251909319370915,
+          "reference_mae_mT": 2.314312694360283,
+          "hinge_bias_mT": 0.2251909319370915,
+          "hinge_mae_mT": 2.314312694360283,
+          "block": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 8.136870029368637,
+            "reference_coverage": {
+              "n": 200,
+              "count": 164,
+              "rate": 0.82,
+              "wilson95": [
+                0.7608852497127511,
+                0.8670537414057983
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 164,
+              "rate": 0.82,
+              "wilson95": [
+                0.7608852497127511,
+                0.8670537414057983
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 11.00357821770261,
+            "reference_coverage": {
+              "n": 200,
+              "count": 185,
+              "rate": 0.925,
+              "wilson95": [
+                0.8799563897637055,
+                0.954025082815618
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 185,
+              "rate": 0.925,
+              "wilson95": [
+                0.8799563897637055,
+                0.954025082815618
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": -0.07782744300456113,
+          "reference_mae_mT": 1.5332534592680291,
+          "hinge_bias_mT": -0.07782744300456113,
+          "hinge_mae_mT": 1.5332534592680291,
+          "block": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 5.7004457691699155,
+            "reference_coverage": {
+              "n": 200,
+              "count": 169,
+              "rate": 0.845,
+              "wilson95": [
+                0.7883930940765792,
+                0.8886036307231068
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 169,
+              "rate": 0.845,
+              "wilson95": [
+                0.7883930940765792,
+                0.8886036307231068
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 7.5589574384677745,
+            "reference_coverage": {
+              "n": 200,
+              "count": 188,
+              "rate": 0.94,
+              "wilson95": [
+                0.8980683070423372,
+                0.9653478057456681
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 188,
+              "rate": 0.94,
+              "wilson95": [
+                0.8980683070423372,
+                0.9653478057456681
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.12,
+        "n": 200,
+        "estimates": 200,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "sharp",
+        "left": {
+          "reference_bias_mT": 2.187417677031054,
+          "reference_mae_mT": 4.174285919596847,
+          "hinge_bias_mT": 28.022548341038927,
+          "hinge_mae_mT": 28.022548341038927,
+          "block": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 24.152070980822156,
+            "reference_coverage": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.018845326377266575
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 25.830112785453412,
+            "reference_coverage": {
+              "n": 200,
+              "count": 188,
+              "rate": 0.94,
+              "wilson95": [
+                0.8980683070423372,
+                0.9653478057456681
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 22,
+              "rate": 0.11,
+              "wilson95": [
+                0.07377244460125303,
+                0.1609269099730149
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": -1.2829000202589567,
+          "reference_mae_mT": 6.811595375092519,
+          "hinge_bias_mT": -38.44875227292244,
+          "hinge_mae_mT": 38.44875227292244,
+          "block": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 22.27412345737595,
+            "reference_coverage": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.018845326377266575
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 21.646467906247473,
+            "reference_coverage": {
+              "n": 200,
+              "count": 184,
+              "rate": 0.92,
+              "wilson95": [
+                0.874010511732856,
+                0.9501594141102401
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 3,
+              "rate": 0.015,
+              "wilson95": [
+                0.00511423779325831,
+                0.04316572879269026
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.18,
+        "n": 200,
+        "estimates": 200,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "sharp",
+        "left": {
+          "reference_bias_mT": 2.0505764122308734,
+          "reference_mae_mT": 4.556603606210901,
+          "hinge_bias_mT": 40.272931733505864,
+          "hinge_mae_mT": 40.272931733505864,
+          "block": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 16.05701459500952,
+            "reference_coverage": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.018845326377266575
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 20.16444865891036,
+            "reference_coverage": {
+              "n": 200,
+              "count": 188,
+              "rate": 0.94,
+              "wilson95": [
+                0.8980683070423372,
+                0.9653478057456681
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.018845326377266575
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": -1.2861330519364622,
+          "reference_mae_mT": 2.846795302990819,
+          "hinge_bias_mT": -51.365050227181584,
+          "hinge_mae_mT": 51.365050227181584,
+          "block": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 12.615384769460318,
+            "reference_coverage": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.018845326377266575
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 15.605739263935007,
+            "reference_coverage": {
+              "n": 200,
+              "count": 192,
+              "rate": 0.96,
+              "wilson95": [
+                0.923067931799067,
+                0.9795943679338476
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.018845326377266575
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.24,
+        "n": 200,
+        "estimates": 200,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "sharp",
+        "left": {
+          "reference_bias_mT": 1.0413829130837615,
+          "reference_mae_mT": 2.978480098475045,
+          "hinge_bias_mT": 51.17369328056976,
+          "hinge_mae_mT": 51.17369328056976,
+          "block": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 15.248301266878183,
+            "reference_coverage": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.018845326377266575
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 18.879641408297545,
+            "reference_coverage": {
+              "n": 200,
+              "count": 192,
+              "rate": 0.96,
+              "wilson95": [
+                0.923067931799067,
+                0.9795943679338476
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.018845326377266575
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": -2.5179239994324676,
+          "reference_mae_mT": 3.0301566225119707,
+          "hinge_bias_mT": -65.50045519682273,
+          "hinge_mae_mT": 65.50045519682273,
+          "block": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 11.504926200920822,
+            "reference_coverage": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.018845326377266575
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 14.447672571053964,
+            "reference_coverage": {
+              "n": 200,
+              "count": 182,
+              "rate": 0.91,
+              "wilson95": [
+                0.8622342812328346,
+                0.9423125511378069
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.018845326377266575
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.3,
+        "n": 200,
+        "estimates": 200,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "sharp",
+        "left": {
+          "reference_bias_mT": -0.05225807937217155,
+          "reference_mae_mT": 3.566443387714384,
+          "hinge_bias_mT": 62.460203687809134,
+          "hinge_mae_mT": 62.460203687809134,
+          "block": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 14.357633347136298,
+            "reference_coverage": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.018845326377266575
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 18.999670343992715,
+            "reference_coverage": {
+              "n": 200,
+              "count": 186,
+              "rate": 0.93,
+              "wilson95": [
+                0.8859451911438936,
+                0.9578478281716571
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.018845326377266575
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": -0.3541818827759059,
+          "reference_mae_mT": 3.6969633711488314,
+          "hinge_bias_mT": -80.65371843411889,
+          "hinge_mae_mT": 80.65371843411889,
+          "block": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 11.235881590027738,
+            "reference_coverage": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.018845326377266575
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 13.525257129088272,
+            "reference_coverage": {
+              "n": 200,
+              "count": 178,
+              "rate": 0.89,
+              "wilson95": [
+                0.839073090026985,
+                0.926227555398747
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.018845326377266575
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.36,
+        "n": 200,
+        "estimates": 200,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "sharp",
+        "left": {
+          "reference_bias_mT": -0.5694602426743534,
+          "reference_mae_mT": 2.093816207814523,
+          "hinge_bias_mT": 74.57626531451018,
+          "hinge_mae_mT": 74.57626531451018,
+          "block": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 12.276724613981715,
+            "reference_coverage": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.018845326377266575
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 18.23244033438725,
+            "reference_coverage": {
+              "n": 200,
+              "count": 192,
+              "rate": 0.96,
+              "wilson95": [
+                0.923067931799067,
+                0.9795943679338476
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.018845326377266575
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": 2.0620142517735607,
+          "reference_mae_mT": 2.8580720929979275,
+          "hinge_bias_mT": -96.8858118206359,
+          "hinge_mae_mT": 96.8858118206359,
+          "block": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 10.2394048316015,
+            "reference_coverage": {
+              "n": 200,
+              "count": 199,
+              "rate": 0.995,
+              "wilson95": [
+                0.9722262956021069,
+                0.9991168312843989
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.018845326377266575
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 200,
+              "count": 200,
+              "rate": 1.0,
+              "wilson95": [
+                0.9811546736227335,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 12.533724885129955,
+            "reference_coverage": {
+              "n": 200,
+              "count": 180,
+              "rate": 0.9,
+              "wilson95": [
+                0.8505941875672826,
+                0.9343295513309041
+              ]
+            },
+            "hinge_coverage": {
+              "n": 200,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.018845326377266575
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "slopes": [
+      {
+        "estimator": "segmented_corner",
+        "width_T": 0,
+        "n": 24,
+        "estimates": 24,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "sharp",
+        "left": {
+          "reference_bias_mT": -1.0459201523927615,
+          "reference_mae_mT": 4.000989427397794,
+          "hinge_bias_mT": -1.0459201523927615,
+          "hinge_mae_mT": 4.000989427397794,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 13.415777841639331,
+            "reference_coverage": {
+              "n": 24,
+              "count": 19,
+              "rate": 0.7916666666666666,
+              "wilson95": [
+                0.5952954674681133,
+                0.9075517464714814
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 19,
+              "rate": 0.7916666666666666,
+              "wilson95": [
+                0.5952954674681133,
+                0.9075517464714814
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 17.299795098475403,
+            "reference_coverage": {
+              "n": 24,
+              "count": 21,
+              "rate": 0.875,
+              "wilson95": [
+                0.6899611872949993,
+                0.9565566591987655
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 21,
+              "rate": 0.875,
+              "wilson95": [
+                0.6899611872949993,
+                0.9565566591987655
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": -0.6313862565167083,
+          "reference_mae_mT": 1.3063202839664518,
+          "hinge_bias_mT": -0.6313862565167083,
+          "hinge_mae_mT": 1.3063202839664518,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 4.366160886611958,
+            "reference_coverage": {
+              "n": 24,
+              "count": 20,
+              "rate": 0.8333333333333334,
+              "wilson95": [
+                0.6414692935030095,
+                0.9332132367136705
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 20,
+              "rate": 0.8333333333333334,
+              "wilson95": [
+                0.6414692935030095,
+                0.9332132367136705
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 5.858933423040742,
+            "reference_coverage": {
+              "n": 24,
+              "count": 23,
+              "rate": 0.9583333333333334,
+              "wilson95": [
+                0.7975819352134406,
+                0.9926065438344942
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 23,
+              "rate": 0.9583333333333334,
+              "wilson95": [
+                0.7975819352134406,
+                0.9926065438344942
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.12,
+        "n": 24,
+        "estimates": 24,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "sharp",
+        "left": {
+          "reference_bias_mT": 4.114559085898917,
+          "reference_mae_mT": 6.056304236402558,
+          "hinge_bias_mT": 17.787871267428923,
+          "hinge_mae_mT": 17.860651859044268,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 30.226312552994628,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 10,
+              "rate": 0.4166666666666667,
+              "wilson95": [
+                0.24467602609811764,
+                0.6116533413477124
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 31.678579464885114,
+            "reference_coverage": {
+              "n": 24,
+              "count": 23,
+              "rate": 0.9583333333333334,
+              "wilson95": [
+                0.7975819352134406,
+                0.9926065438344942
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 12,
+              "rate": 0.5,
+              "wilson95": [
+                0.3142742581957335,
+                0.6857257418042665
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": -1.2198641130977128,
+          "reference_mae_mT": 2.1493165032114843,
+          "hinge_bias_mT": -38.47204072527891,
+          "hinge_mae_mT": 38.47204072527891,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 14.99349353432437,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 17.98308353804673,
+            "reference_coverage": {
+              "n": 24,
+              "count": 22,
+              "rate": 0.9166666666666666,
+              "wilson95": [
+                0.741511978067893,
+                0.9768411847029567
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.18,
+        "n": 24,
+        "estimates": 24,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "sharp",
+        "left": {
+          "reference_bias_mT": -2.6110106627212546,
+          "reference_mae_mT": 7.195931002766091,
+          "hinge_bias_mT": 21.936460017703496,
+          "hinge_mae_mT": 21.936460017703496,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 24.846024487290734,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 2,
+              "rate": 0.08333333333333333,
+              "wilson95": [
+                0.023158815297043306,
+                0.25848802193210685
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 30.958755324210273,
+            "reference_coverage": {
+              "n": 24,
+              "count": 22,
+              "rate": 0.9166666666666666,
+              "wilson95": [
+                0.741511978067893,
+                0.9768411847029567
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 8,
+              "rate": 0.3333333333333333,
+              "wilson95": [
+                0.1797219032729775,
+                0.5329368316186824
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": 1.9993133725828003,
+          "reference_mae_mT": 3.777014908520023,
+          "hinge_bias_mT": -58.3866249630595,
+          "hinge_mae_mT": 58.3866249630595,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 12.15137468233842,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 14.023421562301314,
+            "reference_coverage": {
+              "n": 24,
+              "count": 21,
+              "rate": 0.875,
+              "wilson95": [
+                0.6899611872949993,
+                0.9565566591987655
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.24,
+        "n": 24,
+        "estimates": 24,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "sharp",
+        "left": {
+          "reference_bias_mT": -0.5725246271668927,
+          "reference_mae_mT": 6.50382330022875,
+          "hinge_bias_mT": 24.79955956600088,
+          "hinge_mae_mT": 24.79955956600088,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 22.68880847108521,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 27.288554246245894,
+            "reference_coverage": {
+              "n": 24,
+              "count": 23,
+              "rate": 0.9583333333333334,
+              "wilson95": [
+                0.7975819352134406,
+                0.9926065438344942
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 5,
+              "rate": 0.20833333333333334,
+              "wilson95": [
+                0.09244825352851857,
+                0.40470453253188665
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": 0.0,
+          "reference_mae_mT": 0.0,
+          "hinge_bias_mT": -74.81857216920248,
+          "hinge_mae_mT": 74.81857216920248,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 9.323824784848426,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 12.725917369146226,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.3,
+        "n": 24,
+        "estimates": 24,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "sharp",
+        "left": {
+          "reference_bias_mT": -0.9511174406254819,
+          "reference_mae_mT": 8.322094899349468,
+          "hinge_bias_mT": 30.872781817389818,
+          "hinge_mae_mT": 30.872781817389818,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 19.880075967937042,
+            "reference_coverage": {
+              "n": 24,
+              "count": 23,
+              "rate": 0.9583333333333334,
+              "wilson95": [
+                0.7975819352134406,
+                0.9926065438344942
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 26.047076620857496,
+            "reference_coverage": {
+              "n": 24,
+              "count": 18,
+              "rate": 0.75,
+              "wilson95": [
+                0.55100555994846,
+                0.8800063377140499
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 2,
+              "rate": 0.08333333333333333,
+              "wilson95": [
+                0.023158815297043306,
+                0.25848802193210685
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": -2.9589744192391283,
+          "reference_mae_mT": 5.0005008309154855,
+          "hinge_bias_mT": -92.93340741621985,
+          "hinge_mae_mT": 92.93340741621985,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 8.368962336988732,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 10.584211260538934,
+            "reference_coverage": {
+              "n": 24,
+              "count": 21,
+              "rate": 0.875,
+              "wilson95": [
+                0.6899611872949993,
+                0.9565566591987655
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.36,
+        "n": 24,
+        "estimates": 24,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "sharp",
+        "left": {
+          "reference_bias_mT": -0.37185922871372606,
+          "reference_mae_mT": 6.077644719700015,
+          "hinge_bias_mT": 37.01154866755383,
+          "hinge_mae_mT": 37.01154866755383,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 18.07256990832549,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 22.754933737040847,
+            "reference_coverage": {
+              "n": 24,
+              "count": 20,
+              "rate": 0.8333333333333334,
+              "wilson95": [
+                0.6414692935030095,
+                0.9332132367136705
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 1,
+              "rate": 0.041666666666666664,
+              "wilson95": [
+                0.0073934561655057685,
+                0.20241806478655938
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": -0.23353323389341263,
+          "reference_mae_mT": 2.4950119916312317,
+          "hinge_bias_mT": -109.57844240837933,
+          "hinge_mae_mT": 109.57844240837933,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 11.570395964694649,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 12.675142762554843,
+            "reference_coverage": {
+              "n": 24,
+              "count": 23,
+              "rate": 0.9583333333333334,
+              "wilson95": [
+                0.7975819352134406,
+                0.9926065438344942
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "descending": [
+      {
+        "estimator": "segmented_corner",
+        "width_T": 0,
+        "n": 24,
+        "estimates": 24,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "sharp",
+        "left": {
+          "reference_bias_mT": 0.7062818668088777,
+          "reference_mae_mT": 2.9059114418003014,
+          "hinge_bias_mT": 0.7062818668088777,
+          "hinge_mae_mT": 2.9059114418003014,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 8.188255051317354,
+            "reference_coverage": {
+              "n": 24,
+              "count": 18,
+              "rate": 0.75,
+              "wilson95": [
+                0.55100555994846,
+                0.8800063377140499
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 18,
+              "rate": 0.75,
+              "wilson95": [
+                0.55100555994846,
+                0.8800063377140499
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 9.316897431159433,
+            "reference_coverage": {
+              "n": 24,
+              "count": 20,
+              "rate": 0.8333333333333334,
+              "wilson95": [
+                0.6414692935030095,
+                0.9332132367136705
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 20,
+              "rate": 0.8333333333333334,
+              "wilson95": [
+                0.6414692935030095,
+                0.9332132367136705
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": 0.17014111402191556,
+          "reference_mae_mT": 2.2025686979883683,
+          "hinge_bias_mT": 0.17014111402191556,
+          "hinge_mae_mT": 2.2025686979883683,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 5.668618898124329,
+            "reference_coverage": {
+              "n": 24,
+              "count": 18,
+              "rate": 0.75,
+              "wilson95": [
+                0.55100555994846,
+                0.8800063377140499
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 18,
+              "rate": 0.75,
+              "wilson95": [
+                0.55100555994846,
+                0.8800063377140499
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 6.26128792820609,
+            "reference_coverage": {
+              "n": 24,
+              "count": 16,
+              "rate": 0.6666666666666666,
+              "wilson95": [
+                0.4670631683813174,
+                0.8202780967270225
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 16,
+              "rate": 0.6666666666666666,
+              "wilson95": [
+                0.4670631683813174,
+                0.8202780967270225
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.12,
+        "n": 24,
+        "estimates": 24,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "sharp",
+        "left": {
+          "reference_bias_mT": 4.052398979254209,
+          "reference_mae_mT": 6.5817379961515075,
+          "hinge_bias_mT": 30.184340323873627,
+          "hinge_mae_mT": 30.184340323873627,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 27.566624537517757,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 21.997087043531792,
+            "reference_coverage": {
+              "n": 24,
+              "count": 19,
+              "rate": 0.7916666666666666,
+              "wilson95": [
+                0.5952954674681133,
+                0.9075517464714814
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": -0.5048539488915482,
+          "reference_mae_mT": 2.5922101806518474,
+          "hinge_bias_mT": -33.85573052792834,
+          "hinge_mae_mT": 33.85573052792834,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 23.629184355203282,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 16.602802193904846,
+            "reference_coverage": {
+              "n": 24,
+              "count": 23,
+              "rate": 0.9583333333333334,
+              "wilson95": [
+                0.7975819352134406,
+                0.9926065438344942
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.18,
+        "n": 24,
+        "estimates": 24,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "sharp",
+        "left": {
+          "reference_bias_mT": 1.2198133822785562,
+          "reference_mae_mT": 4.6746114438573345,
+          "hinge_bias_mT": 39.44954698753755,
+          "hinge_mae_mT": 39.44954698753755,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 18.17809827449013,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 18.162161429272444,
+            "reference_coverage": {
+              "n": 24,
+              "count": 22,
+              "rate": 0.9166666666666666,
+              "wilson95": [
+                0.741511978067893,
+                0.9768411847029567
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": 1.0305398243302861,
+          "reference_mae_mT": 3.3940005105179325,
+          "hinge_bias_mT": -48.68984184750753,
+          "hinge_mae_mT": 48.68984184750753,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 12.314392456831266,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 13.146592885289834,
+            "reference_coverage": {
+              "n": 24,
+              "count": 17,
+              "rate": 0.7083333333333334,
+              "wilson95": [
+                0.5083230633550337,
+                0.8508535180303913
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.24,
+        "n": 24,
+        "estimates": 24,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "sharp",
+        "left": {
+          "reference_bias_mT": 0.4539601046744853,
+          "reference_mae_mT": 2.89124960419009,
+          "hinge_bias_mT": 50.4313431556217,
+          "hinge_mae_mT": 50.4313431556217,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 14.624538787533206,
+            "reference_coverage": {
+              "n": 24,
+              "count": 23,
+              "rate": 0.9583333333333334,
+              "wilson95": [
+                0.7975819352134406,
+                0.9926065438344942
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 16.007329078749446,
+            "reference_coverage": {
+              "n": 24,
+              "count": 20,
+              "rate": 0.8333333333333334,
+              "wilson95": [
+                0.6414692935030095,
+                0.9332132367136705
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": -0.2309216639811799,
+          "reference_mae_mT": 2.7385683215738013,
+          "hinge_bias_mT": -65.05245482911137,
+          "hinge_mae_mT": 65.05245482911137,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 11.57586587870115,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 13.376690884325804,
+            "reference_coverage": {
+              "n": 24,
+              "count": 23,
+              "rate": 0.9583333333333334,
+              "wilson95": [
+                0.7975819352134406,
+                0.9926065438344942
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.3,
+        "n": 24,
+        "estimates": 24,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "sharp",
+        "left": {
+          "reference_bias_mT": 0.6579760466094801,
+          "reference_mae_mT": 5.793297472467522,
+          "hinge_bias_mT": 60.97228399280325,
+          "hinge_mae_mT": 60.97228399280325,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 14.183245725297759,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 17.41746467945234,
+            "reference_coverage": {
+              "n": 24,
+              "count": 21,
+              "rate": 0.875,
+              "wilson95": [
+                0.6899611872949993,
+                0.9565566591987655
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": -0.5999608990845765,
+          "reference_mae_mT": 3.4010519695487997,
+          "hinge_bias_mT": -79.7045472996246,
+          "hinge_mae_mT": 79.7045472996246,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 11.993646757538833,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 13.329960566018315,
+            "reference_coverage": {
+              "n": 24,
+              "count": 19,
+              "rate": 0.7916666666666666,
+              "wilson95": [
+                0.5952954674681133,
+                0.9075517464714814
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.36,
+        "n": 24,
+        "estimates": 24,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "sharp",
+        "left": {
+          "reference_bias_mT": 0.45300086345815654,
+          "reference_mae_mT": 3.452987137928409,
+          "hinge_bias_mT": 74.20063851629013,
+          "hinge_mae_mT": 74.20063851629013,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 12.453534512232041,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 13.640128974931907,
+            "reference_coverage": {
+              "n": 24,
+              "count": 21,
+              "rate": 0.875,
+              "wilson95": [
+                0.6899611872949993,
+                0.9565566591987655
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": -1.9139899507034652,
+          "reference_mae_mT": 3.7903006381014848,
+          "hinge_bias_mT": -94.68775528421584,
+          "hinge_mae_mT": 94.68775528421584,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 9.746149344282381,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 11.107576788223275,
+            "reference_coverage": {
+              "n": 24,
+              "count": 20,
+              "rate": 0.8333333333333334,
+              "wilson95": [
+                0.6414692935030095,
+                0.9332132367136705
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "rounded": [
+      {
+        "estimator": "segmented_corner",
+        "width_T": 0,
+        "n": 24,
+        "estimates": 24,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "nominal",
+        "left": {
+          "reference_bias_mT": 15.612179019169801,
+          "reference_mae_mT": 15.612179019169801,
+          "hinge_bias_mT": 15.612179019169801,
+          "hinge_mae_mT": 15.612179019169801,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 28.316599267057654,
+            "reference_coverage": {
+              "n": 24,
+              "count": 12,
+              "rate": 0.5,
+              "wilson95": [
+                0.3142742581957335,
+                0.6857257418042665
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 12,
+              "rate": 0.5,
+              "wilson95": [
+                0.3142742581957335,
+                0.6857257418042665
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 11.810154652627174,
+            "reference_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": -14.095899033711945,
+          "reference_mae_mT": 14.095899033711945,
+          "hinge_bias_mT": -14.095899033711945,
+          "hinge_mae_mT": 14.095899033711945,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 19.453794099086892,
+            "reference_coverage": {
+              "n": 24,
+              "count": 2,
+              "rate": 0.08333333333333333,
+              "wilson95": [
+                0.023158815297043306,
+                0.25848802193210685
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 2,
+              "rate": 0.08333333333333333,
+              "wilson95": [
+                0.023158815297043306,
+                0.25848802193210685
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 7.823606423679187,
+            "reference_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.12,
+        "n": 24,
+        "estimates": 24,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "nominal",
+        "left": {
+          "reference_bias_mT": 3.260241599850166,
+          "reference_mae_mT": 16.43754964818056,
+          "hinge_bias_mT": 73.53401238180761,
+          "hinge_mae_mT": 73.53401238180761,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 11,
+              "rate": 0.4583333333333333,
+              "wilson95": [
+                0.2789133373121099,
+                0.6492513464108051
+              ]
+            },
+            "failures": 13,
+            "width_mT": 389.1745162443394,
+            "reference_coverage": {
+              "n": 11,
+              "count": 11,
+              "rate": 1.0,
+              "wilson95": [
+                0.7411670330319684,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 11,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.2588329669680317
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 25.864313193338802,
+            "reference_coverage": {
+              "n": 24,
+              "count": 9,
+              "rate": 0.375,
+              "wilson95": [
+                0.21159367559548778,
+                0.5729003755732572
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": -2.178441809885412,
+          "reference_mae_mT": 12.010865772955091,
+          "hinge_bias_mT": -97.82876584164266,
+          "hinge_mae_mT": 97.82876584164266,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 11,
+              "rate": 0.4583333333333333,
+              "wilson95": [
+                0.2789133373121099,
+                0.6492513464108051
+              ]
+            },
+            "failures": 13,
+            "width_mT": 388.1402354617454,
+            "reference_coverage": {
+              "n": 11,
+              "count": 11,
+              "rate": 1.0,
+              "wilson95": [
+                0.7411670330319684,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 11,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.2588329669680317
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 20.779658068243965,
+            "reference_coverage": {
+              "n": 24,
+              "count": 12,
+              "rate": 0.5,
+              "wilson95": [
+                0.3142742581957335,
+                0.6857257418042665
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.18,
+        "n": 24,
+        "estimates": 24,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "nominal",
+        "left": {
+          "reference_bias_mT": 4.574090867317619,
+          "reference_mae_mT": 9.299262072933468,
+          "hinge_bias_mT": 79.54636875639481,
+          "hinge_mae_mT": 79.54636875639481,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 297.88620661615136,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 22.16594415377811,
+            "reference_coverage": {
+              "n": 24,
+              "count": 15,
+              "rate": 0.625,
+              "wilson95": [
+                0.42709962442674276,
+                0.7884063244045122
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": -1.5889319470788197,
+          "reference_mae_mT": 7.405448356007816,
+          "hinge_bias_mT": -101.46083990191272,
+          "hinge_mae_mT": 101.46083990191272,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 300.6833058883648,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 15.393177975332241,
+            "reference_coverage": {
+              "n": 24,
+              "count": 14,
+              "rate": 0.5833333333333334,
+              "wilson95": [
+                0.3883466586522876,
+                0.7553239739018824
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.24,
+        "n": 24,
+        "estimates": 24,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "nominal",
+        "left": {
+          "reference_bias_mT": 2.7813733694005975,
+          "reference_mae_mT": 9.106918741443925,
+          "hinge_bias_mT": 82.10841642925804,
+          "hinge_mae_mT": 82.10841642925804,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 105.15952294153597,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 17.783311431293487,
+            "reference_coverage": {
+              "n": 24,
+              "count": 15,
+              "rate": 0.625,
+              "wilson95": [
+                0.42709962442674276,
+                0.7884063244045122
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": 0.0035190837193722992,
+          "reference_mae_mT": 7.983999404904112,
+          "hinge_bias_mT": -109.60085689761841,
+          "hinge_mae_mT": 109.60085689761841,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 71.97493204036788,
+            "reference_coverage": {
+              "n": 24,
+              "count": 13,
+              "rate": 0.5416666666666666,
+              "wilson95": [
+                0.3507486535891948,
+                0.72108666268789
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 15.681732070885227,
+            "reference_coverage": {
+              "n": 24,
+              "count": 13,
+              "rate": 0.5416666666666666,
+              "wilson95": [
+                0.3507486535891948,
+                0.72108666268789
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.3,
+        "n": 24,
+        "estimates": 24,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "nominal",
+        "left": {
+          "reference_bias_mT": 1.979016285343027,
+          "reference_mae_mT": 5.358845051709693,
+          "hinge_bias_mT": 89.41020159426388,
+          "hinge_mae_mT": 89.41020159426388,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 46.836270962663484,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 18.767919391758202,
+            "reference_coverage": {
+              "n": 24,
+              "count": 17,
+              "rate": 0.7083333333333334,
+              "wilson95": [
+                0.5083230633550337,
+                0.8508535180303913
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": -0.5791526782659521,
+          "reference_mae_mT": 5.3013603036953985,
+          "hinge_bias_mT": -117.76152738539322,
+          "hinge_mae_mT": 117.76152738539322,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 35.80875874740388,
+            "reference_coverage": {
+              "n": 24,
+              "count": 11,
+              "rate": 0.4583333333333333,
+              "wilson95": [
+                0.2789133373121099,
+                0.6492513464108051
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 13.42061173342187,
+            "reference_coverage": {
+              "n": 24,
+              "count": 17,
+              "rate": 0.7083333333333334,
+              "wilson95": [
+                0.5083230633550337,
+                0.8508535180303913
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.36,
+        "n": 24,
+        "estimates": 24,
+        "unresolved": 0,
+        "reference_unresolved": 0,
+        "hinge_kind": "nominal",
+        "left": {
+          "reference_bias_mT": -1.3898115217368023,
+          "reference_mae_mT": 6.1090290852772,
+          "hinge_bias_mT": 96.55821852515389,
+          "hinge_mae_mT": 96.55821852515389,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 45.256185130880915,
+            "reference_coverage": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 17.652516338793887,
+            "reference_coverage": {
+              "n": 24,
+              "count": 18,
+              "rate": 0.75,
+              "wilson95": [
+                0.55100555994846,
+                0.8800063377140499
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        },
+        "right": {
+          "reference_bias_mT": -4.2870531108974985,
+          "reference_mae_mT": 6.076171818835129,
+          "hinge_bias_mT": -129.11657396534494,
+          "hinge_mae_mT": 129.11657396534494,
+          "block": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 33.209499915276275,
+            "reference_coverage": {
+              "n": 24,
+              "count": 22,
+              "rate": 0.9166666666666666,
+              "wilson95": [
+                0.741511978067893,
+                0.9768411847029567
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          },
+          "ar_basic": {
+            "finite": {
+              "n": 24,
+              "count": 24,
+              "rate": 1.0,
+              "wilson95": [
+                0.8620237953250198,
+                1.0
+              ]
+            },
+            "failures": 0,
+            "width_mT": 13.592680585361506,
+            "reference_coverage": {
+              "n": 24,
+              "count": 15,
+              "rate": 0.625,
+              "wilson95": [
+                0.42709962442674276,
+                0.7884063244045122
+              ]
+            },
+            "hinge_coverage": {
+              "n": 24,
+              "count": 0,
+              "rate": 0.0,
+              "wilson95": [
+                0.0,
+                0.13797620467498017
+              ]
+            }
+          }
+        }
+      }
+    ],
+    "line": [
+      {
+        "estimator": "segmented_corner",
+        "width_T": 0,
+        "n": 24,
+        "estimates": 0,
+        "unresolved": 24,
+        "false_positive": {
+          "n": 24,
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.13797620467498017
+          ]
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.12,
+        "n": 24,
+        "estimates": 0,
+        "unresolved": 24,
+        "false_positive": {
+          "n": 24,
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.13797620467498017
+          ]
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.18,
+        "n": 24,
+        "estimates": 0,
+        "unresolved": 24,
+        "false_positive": {
+          "n": 24,
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.13797620467498017
+          ]
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.24,
+        "n": 24,
+        "estimates": 0,
+        "unresolved": 24,
+        "false_positive": {
+          "n": 24,
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.13797620467498017
+          ]
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.3,
+        "n": 24,
+        "estimates": 0,
+        "unresolved": 24,
+        "false_positive": {
+          "n": 24,
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.13797620467498017
+          ]
+        }
+      },
+      {
+        "estimator": "threshold",
+        "width_T": 0.36,
+        "n": 24,
+        "estimates": 0,
+        "unresolved": 24,
+        "false_positive": {
+          "n": 24,
+          "count": 0,
+          "rate": 0.0,
+          "wilson95": [
+            0.0,
+            0.13797620467498017
+          ]
+        }
+      }
+    ]
+  }
+}

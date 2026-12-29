@@ -1,0 +1,670 @@
+{
+  "numbers": {
+    "primary fitted 0 T joint given_interval": {
+      "text": "379 of 400 (94.8%, 92.1–96.5%)",
+      "what": "primary fitted 0 T joint given_interval",
+      "file": "joint/summary.json"
+    },
+    "primary fitted 0 T width given_interval": {
+      "text": "380 of 400 (95.0%, 92.4–96.7%)",
+      "what": "primary fitted 0 T width given_interval",
+      "file": "joint/summary.json"
+    },
+    "primary fitted 0 T separate given_interval": {
+      "text": "338 of 400 (84.5%, 80.6–87.7%)",
+      "what": "primary fitted 0 T separate given_interval",
+      "file": "joint/summary.json"
+    },
+    "primary fitted 0.36 T joint given_interval": {
+      "text": "397 of 400 (99.2%, 97.8–99.7%)",
+      "what": "primary fitted 0.36 T joint given_interval",
+      "file": "joint/summary.json"
+    },
+    "C1 fitted 0 T joint given_interval": {
+      "text": "62 of 64 (96.9%, 89.3–99.1%)",
+      "what": "C1 fitted 0 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C1 fitted 0 T width given_interval": {
+      "text": "62 of 64 (96.9%, 89.3–99.1%)",
+      "what": "C1 fitted 0 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C1 fitted 0.36 T joint given_interval": {
+      "text": "64 of 64 (100.0%, 94.3–100.0%)",
+      "what": "C1 fitted 0.36 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C1 fitted 0.36 T width given_interval": {
+      "text": "64 of 64 (100.0%, 94.3–100.0%)",
+      "what": "C1 fitted 0.36 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C1 fitted corner mean full left width in mT": {
+      "text": "3.1",
+      "what": "C1 fitted corner mean full left width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C1 fitted corner mean full right width in mT": {
+      "text": "2.8",
+      "what": "C1 fitted corner mean full right width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C1 fitted corner mean full width width in mT": {
+      "text": "3.4",
+      "what": "C1 fitted corner mean full width width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C1 blocks 0 T joint given_interval": {
+      "text": "61 of 64 (95.3%, 87.1–98.4%)",
+      "what": "C1 blocks 0 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C1 blocks 0 T width given_interval": {
+      "text": "62 of 64 (96.9%, 89.3–99.1%)",
+      "what": "C1 blocks 0 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C1 blocks 0.36 T joint given_interval": {
+      "text": "64 of 64 (100.0%, 94.3–100.0%)",
+      "what": "C1 blocks 0.36 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C1 blocks 0.36 T width given_interval": {
+      "text": "64 of 64 (100.0%, 94.3–100.0%)",
+      "what": "C1 blocks 0.36 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C1 blocks corner mean full left width in mT": {
+      "text": "2.7",
+      "what": "C1 blocks corner mean full left width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C1 blocks corner mean full right width in mT": {
+      "text": "2.5",
+      "what": "C1 blocks corner mean full right width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C1 blocks corner mean full width width in mT": {
+      "text": "3.0",
+      "what": "C1 blocks corner mean full width width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C1 fitted 0 T separate given_interval": {
+      "text": "56 of 64 (87.5%, 77.2–93.5%)",
+      "what": "C1 fitted 0 T separate given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C2 fitted 0 T joint given_interval": {
+      "text": "64 of 64 (100.0%, 94.3–100.0%)",
+      "what": "C2 fitted 0 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C2 fitted 0 T width given_interval": {
+      "text": "64 of 64 (100.0%, 94.3–100.0%)",
+      "what": "C2 fitted 0 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C2 fitted 0.36 T joint given_interval": {
+      "text": "64 of 64 (100.0%, 94.3–100.0%)",
+      "what": "C2 fitted 0.36 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C2 fitted 0.36 T width given_interval": {
+      "text": "63 of 64 (98.4%, 91.7–99.7%)",
+      "what": "C2 fitted 0.36 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C2 fitted corner mean full left width in mT": {
+      "text": "19.1",
+      "what": "C2 fitted corner mean full left width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C2 fitted corner mean full right width in mT": {
+      "text": "13.0",
+      "what": "C2 fitted corner mean full right width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C2 fitted corner mean full width width in mT": {
+      "text": "18.5",
+      "what": "C2 fitted corner mean full width width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C2 blocks 0 T joint given_interval": {
+      "text": "59 of 64 (92.2%, 83.0–96.6%)",
+      "what": "C2 blocks 0 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C2 blocks 0 T width given_interval": {
+      "text": "59 of 64 (92.2%, 83.0–96.6%)",
+      "what": "C2 blocks 0 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C2 blocks 0.36 T joint given_interval": {
+      "text": "63 of 64 (98.4%, 91.7–99.7%)",
+      "what": "C2 blocks 0.36 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C2 blocks 0.36 T width given_interval": {
+      "text": "64 of 64 (100.0%, 94.3–100.0%)",
+      "what": "C2 blocks 0.36 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C2 blocks corner mean full left width in mT": {
+      "text": "10.0",
+      "what": "C2 blocks corner mean full left width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C2 blocks corner mean full right width in mT": {
+      "text": "6.5",
+      "what": "C2 blocks corner mean full right width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C2 blocks corner mean full width width in mT": {
+      "text": "9.8",
+      "what": "C2 blocks corner mean full width width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C2 fitted 0 T separate given_interval": {
+      "text": "64 of 64 (100.0%, 94.3–100.0%)",
+      "what": "C2 fitted 0 T separate given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C3 fitted 0 T joint given_interval": {
+      "text": "63 of 64 (98.4%, 91.7–99.7%)",
+      "what": "C3 fitted 0 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C3 fitted 0 T width given_interval": {
+      "text": "63 of 64 (98.4%, 91.7–99.7%)",
+      "what": "C3 fitted 0 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C3 fitted 0.36 T joint given_interval": {
+      "text": "60 of 64 (93.8%, 85.0–97.5%)",
+      "what": "C3 fitted 0.36 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C3 fitted 0.36 T width given_interval": {
+      "text": "62 of 64 (96.9%, 89.3–99.1%)",
+      "what": "C3 fitted 0.36 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C3 fitted corner mean full left width in mT": {
+      "text": "12.4",
+      "what": "C3 fitted corner mean full left width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C3 fitted corner mean full right width in mT": {
+      "text": "11.5",
+      "what": "C3 fitted corner mean full right width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C3 fitted corner mean full width width in mT": {
+      "text": "13.7",
+      "what": "C3 fitted corner mean full width width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C3 blocks 0 T joint given_interval": {
+      "text": "58 of 64 (90.6%, 81.0–95.6%)",
+      "what": "C3 blocks 0 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C3 blocks 0 T width given_interval": {
+      "text": "59 of 64 (92.2%, 83.0–96.6%)",
+      "what": "C3 blocks 0 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C3 blocks 0.36 T joint given_interval": {
+      "text": "60 of 64 (93.8%, 85.0–97.5%)",
+      "what": "C3 blocks 0.36 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C3 blocks 0.36 T width given_interval": {
+      "text": "61 of 64 (95.3%, 87.1–98.4%)",
+      "what": "C3 blocks 0.36 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C3 blocks corner mean full left width in mT": {
+      "text": "9.1",
+      "what": "C3 blocks corner mean full left width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C3 blocks corner mean full right width in mT": {
+      "text": "8.6",
+      "what": "C3 blocks corner mean full right width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C3 blocks corner mean full width width in mT": {
+      "text": "9.9",
+      "what": "C3 blocks corner mean full width width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C3 fitted 0 T separate given_interval": {
+      "text": "61 of 64 (95.3%, 87.1–98.4%)",
+      "what": "C3 fitted 0 T separate given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C4 fitted 0 T joint given_interval": {
+      "text": "58 of 64 (90.6%, 81.0–95.6%)",
+      "what": "C4 fitted 0 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C4 fitted 0 T width given_interval": {
+      "text": "61 of 64 (95.3%, 87.1–98.4%)",
+      "what": "C4 fitted 0 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C4 fitted 0.36 T joint given_interval": {
+      "text": "63 of 64 (98.4%, 91.7–99.7%)",
+      "what": "C4 fitted 0.36 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C4 fitted 0.36 T width given_interval": {
+      "text": "62 of 64 (96.9%, 89.3–99.1%)",
+      "what": "C4 fitted 0.36 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C4 fitted corner mean full left width in mT": {
+      "text": "21.7",
+      "what": "C4 fitted corner mean full left width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C4 fitted corner mean full right width in mT": {
+      "text": "16.6",
+      "what": "C4 fitted corner mean full right width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C4 fitted corner mean full width width in mT": {
+      "text": "21.6",
+      "what": "C4 fitted corner mean full width width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C4 blocks 0 T joint given_interval": {
+      "text": "44 of 64 (68.8%, 56.6–78.8%)",
+      "what": "C4 blocks 0 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C4 blocks 0 T width given_interval": {
+      "text": "55 of 64 (85.9%, 75.4–92.4%)",
+      "what": "C4 blocks 0 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C4 blocks 0.36 T joint given_interval": {
+      "text": "63 of 64 (98.4%, 91.7–99.7%)",
+      "what": "C4 blocks 0.36 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C4 blocks 0.36 T width given_interval": {
+      "text": "62 of 64 (96.9%, 89.3–99.1%)",
+      "what": "C4 blocks 0.36 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C4 blocks corner mean full left width in mT": {
+      "text": "13.2",
+      "what": "C4 blocks corner mean full left width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C4 blocks corner mean full right width in mT": {
+      "text": "10.0",
+      "what": "C4 blocks corner mean full right width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C4 blocks corner mean full width width in mT": {
+      "text": "13.2",
+      "what": "C4 blocks corner mean full width width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C4 fitted 0 T separate given_interval": {
+      "text": "55 of 64 (85.9%, 75.4–92.4%)",
+      "what": "C4 fitted 0 T separate given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C5 fitted 0 T joint given_interval": {
+      "text": "53 of 64 (82.8%, 71.8–90.1%)",
+      "what": "C5 fitted 0 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C5 fitted 0 T width given_interval": {
+      "text": "58 of 64 (90.6%, 81.0–95.6%)",
+      "what": "C5 fitted 0 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C5 fitted 0.36 T joint given_interval": {
+      "text": "57 of 64 (89.1%, 79.1–94.6%)",
+      "what": "C5 fitted 0.36 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C5 fitted 0.36 T width given_interval": {
+      "text": "61 of 64 (95.3%, 87.1–98.4%)",
+      "what": "C5 fitted 0.36 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C5 fitted corner mean full left width in mT": {
+      "text": "46.3",
+      "what": "C5 fitted corner mean full left width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C5 fitted corner mean full right width in mT": {
+      "text": "38.7",
+      "what": "C5 fitted corner mean full right width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C5 fitted corner mean full width width in mT": {
+      "text": "47.8",
+      "what": "C5 fitted corner mean full width width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C5 blocks 0 T joint given_interval": {
+      "text": "37 of 64 (57.8%, 45.6–69.1%)",
+      "what": "C5 blocks 0 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C5 blocks 0 T width given_interval": {
+      "text": "48 of 64 (75.0%, 63.2–84.0%)",
+      "what": "C5 blocks 0 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C5 blocks 0.36 T joint given_interval": {
+      "text": "55 of 64 (85.9%, 75.4–92.4%)",
+      "what": "C5 blocks 0.36 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C5 blocks 0.36 T width given_interval": {
+      "text": "59 of 64 (92.2%, 83.0–96.6%)",
+      "what": "C5 blocks 0.36 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C5 blocks corner mean full left width in mT": {
+      "text": "29.7",
+      "what": "C5 blocks corner mean full left width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C5 blocks corner mean full right width in mT": {
+      "text": "24.6",
+      "what": "C5 blocks corner mean full right width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C5 blocks corner mean full width width in mT": {
+      "text": "31.4",
+      "what": "C5 blocks corner mean full width width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C5 fitted 0 T separate given_interval": {
+      "text": "45 of 64 (70.3%, 58.2–80.1%)",
+      "what": "C5 fitted 0 T separate given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C6 fitted 0 T joint given_interval": {
+      "text": "33 of 64 (51.6%, 39.6–63.4%)",
+      "what": "C6 fitted 0 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C6 fitted 0 T width given_interval": {
+      "text": "38 of 64 (59.4%, 47.1–70.5%)",
+      "what": "C6 fitted 0 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C6 fitted 0.36 T joint given_interval": {
+      "text": "58 of 64 (90.6%, 81.0–95.6%)",
+      "what": "C6 fitted 0.36 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C6 fitted 0.36 T width given_interval": {
+      "text": "60 of 64 (93.8%, 85.0–97.5%)",
+      "what": "C6 fitted 0.36 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C6 fitted corner mean full left width in mT": {
+      "text": "16.2",
+      "what": "C6 fitted corner mean full left width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C6 fitted corner mean full right width in mT": {
+      "text": "14.2",
+      "what": "C6 fitted corner mean full right width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C6 fitted corner mean full width width in mT": {
+      "text": "16.8",
+      "what": "C6 fitted corner mean full width width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C6 blocks 0 T joint given_interval": {
+      "text": "21 of 64 (32.8%, 22.6–45.0%)",
+      "what": "C6 blocks 0 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C6 blocks 0 T width given_interval": {
+      "text": "30 of 64 (46.9%, 35.2–58.9%)",
+      "what": "C6 blocks 0 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C6 blocks 0.36 T joint given_interval": {
+      "text": "56 of 64 (87.5%, 77.2–93.5%)",
+      "what": "C6 blocks 0.36 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C6 blocks 0.36 T width given_interval": {
+      "text": "60 of 64 (93.8%, 85.0–97.5%)",
+      "what": "C6 blocks 0.36 T width given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C6 blocks corner mean full left width in mT": {
+      "text": "10.9",
+      "what": "C6 blocks corner mean full left width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C6 blocks corner mean full right width in mT": {
+      "text": "9.5",
+      "what": "C6 blocks corner mean full right width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C6 blocks corner mean full width width in mT": {
+      "text": "11.6",
+      "what": "C6 blocks corner mean full width width in mT",
+      "file": "holdout/summary.json"
+    },
+    "C6 fitted 0 T separate given_interval": {
+      "text": "25 of 64 (39.1%, 28.1–51.3%)",
+      "what": "C6 fitted 0 T separate given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C4 fitted corner misses right_only": {
+      "text": "6",
+      "what": "C4 fitted corner misses right_only",
+      "file": "holdout/summary.json"
+    },
+    "C6 fitted corner misses left_only": {
+      "text": "8",
+      "what": "C6 fitted corner misses left_only",
+      "file": "holdout/summary.json"
+    },
+    "C6 fitted corner misses right_only": {
+      "text": "19",
+      "what": "C6 fitted corner misses right_only",
+      "file": "holdout/summary.json"
+    },
+    "C6 fitted corner misses both": {
+      "text": "4",
+      "what": "C6 fitted corner misses both",
+      "file": "holdout/summary.json"
+    },
+    "C7 missing fitted threshold box no fit": {
+      "text": "8",
+      "what": "C7 missing fitted threshold box no fit",
+      "file": "holdout/summary.json"
+    },
+    "C7 missing fitted threshold box no estimate": {
+      "text": "7",
+      "what": "C7 missing fitted threshold box no estimate",
+      "file": "holdout/summary.json"
+    },
+    "C7 missing fitted threshold box few resamples": {
+      "text": "49",
+      "what": "C7 missing fitted threshold box few resamples",
+      "file": "holdout/summary.json"
+    },
+    "C7 blocks 0.36 T joint given_interval": {
+      "text": "41 of 46 (89.1%, 77.0–95.3%)",
+      "what": "C7 blocks 0.36 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "C7 blocks 0.36 T joint all_traces": {
+      "text": "41 of 64 (64.1%, 51.8–74.7%)",
+      "what": "C7 blocks 0.36 T joint all_traces",
+      "file": "holdout/summary.json"
+    },
+    "R1 fitted 0.36 T joint given_interval": {
+      "text": "64 of 64 (100.0%, 94.3–100.0%)",
+      "what": "R1 fitted 0.36 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "Rounded corner boxes returned fitted": {
+      "text": "64",
+      "what": "Rounded corner boxes returned fitted",
+      "file": "holdout/summary.json"
+    },
+    "R1 blocks 0.36 T joint given_interval": {
+      "text": "64 of 64 (100.0%, 94.3–100.0%)",
+      "what": "R1 blocks 0.36 T joint given_interval",
+      "file": "holdout/summary.json"
+    },
+    "Rounded corner boxes returned blocks": {
+      "text": "64",
+      "what": "Rounded corner boxes returned blocks",
+      "file": "holdout/summary.json"
+    },
+    "Earlier coverage percent": {
+      "text": "94.75",
+      "what": "Earlier coverage percent",
+      "file": "joint/summary.json"
+    },
+    "C1 fitted later draws": {
+      "text": "62 to 62, 10 of 10 inside",
+      "what": "C1 fitted later draws",
+      "file": "holdout/reseed.json"
+    },
+    "C1 blocks later draws": {
+      "text": "59 to 62, 10 of 10 inside",
+      "what": "C1 blocks later draws",
+      "file": "holdout/reseed.json"
+    },
+    "C2 fitted later draws": {
+      "text": "64 to 64, 0 of 10 inside",
+      "what": "C2 fitted later draws",
+      "file": "holdout/reseed.json"
+    },
+    "C2 blocks later draws": {
+      "text": "57 to 60, 3 of 10 inside",
+      "what": "C2 blocks later draws",
+      "file": "holdout/reseed.json"
+    },
+    "C3 fitted later draws": {
+      "text": "62 to 63, 7 of 10 inside",
+      "what": "C3 fitted later draws",
+      "file": "holdout/reseed.json"
+    },
+    "C3 blocks later draws": {
+      "text": "57 to 59, 6 of 10 inside",
+      "what": "C3 blocks later draws",
+      "file": "holdout/reseed.json"
+    },
+    "C4 fitted later draws": {
+      "text": "58 to 59, 6 of 10 inside",
+      "what": "C4 fitted later draws",
+      "file": "holdout/reseed.json"
+    },
+    "C4 blocks later draws": {
+      "text": "43 to 46, 0 of 10 inside",
+      "what": "C4 blocks later draws",
+      "file": "holdout/reseed.json"
+    },
+    "left absolute error mT": {
+      "text": "12",
+      "what": "left absolute error mT",
+      "file": "holdout/miss.json"
+    },
+    "right absolute error mT": {
+      "text": "11",
+      "what": "right absolute error mT",
+      "file": "holdout/miss.json"
+    },
+    "example seed": {
+      "text": "301373",
+      "what": "example seed",
+      "file": "holdout/miss.json"
+    },
+    "matched workbook rows": {
+      "text": "2582",
+      "what": "matched workbook rows",
+      "file": "holdout/measured.json"
+    },
+    "matched boundary pairs": {
+      "text": "10",
+      "what": "matched boundary pairs",
+      "file": "holdout/measured.json"
+    },
+    "absolute error correlations": {
+      "text": "0.00 to 0.31",
+      "what": "absolute error correlations",
+      "file": "holdout/summary.json"
+    },
+    "exact threshold pair C1": {
+      "text": "54",
+      "what": "exact threshold pair C1",
+      "file": "holdout/summary.json"
+    },
+    "pass count": {
+      "text": "1",
+      "what": "pass count",
+      "file": "holdout/summary.json"
+    },
+    "tilted corner returns with blocks": {
+      "text": "50",
+      "what": "tilted corner returns with blocks",
+      "file": "holdout/summary.json"
+    },
+    "largest separation change when mixed": {
+      "text": "2",
+      "what": "largest separation change when mixed",
+      "file": "holdout/summary.json"
+    }
+  },
+  "settings": [
+    "0",
+    "0.95",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "10",
+    "40",
+    "64",
+    "80",
+    "90",
+    "92",
+    "95",
+    "98",
+    "136",
+    "150",
+    "161",
+    "350",
+    "399",
+    "400",
+    "0.36",
+    "0.65",
+    "650",
+    "950",
+    "7.6",
+    "0.5",
+    "4.0",
+    "0.8",
+    "2.6",
+    "3.4"
+  ]
+}

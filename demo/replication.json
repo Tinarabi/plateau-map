@@ -1,0 +1,140 @@
+{
+  "seeds": [
+    40,
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    62,
+    63
+  ],
+  "replicates": 99,
+  "bootstrap_start": 3140,
+  "summary": [
+    {
+      "method": "segmented_corner",
+      "target": "planted_corner",
+      "width_T": 0,
+      "n": 24,
+      "bias_T": [
+        0.0004146623277446193,
+        0.0005780426584609718
+      ],
+      "mean_abs_error_T": [
+        0.002262138300779352,
+        0.0013559131472126729
+      ],
+      "covered": [
+        20,
+        22
+      ]
+    },
+    {
+      "method": "threshold_boundary",
+      "target": "planted_corner",
+      "width_T": 0.12,
+      "n": 24,
+      "bias_T": [
+        0.028594616267308397,
+        -0.03561775887383434
+      ],
+      "mean_abs_error_T": [
+        0.028594616267308397,
+        0.03561775887383434
+      ],
+      "covered": [
+        0,
+        0
+      ]
+    },
+    {
+      "method": "threshold_boundary",
+      "target": "planted_corner",
+      "width_T": 0.18,
+      "n": 24,
+      "bias_T": [
+        0.04178236329512278,
+        -0.05167919971338277
+      ],
+      "mean_abs_error_T": [
+        0.04178236329512278,
+        0.05167919971338277
+      ],
+      "covered": [
+        0,
+        0
+      ]
+    },
+    {
+      "method": "threshold_boundary",
+      "target": "planted_corner",
+      "width_T": 0.24,
+      "n": 24,
+      "bias_T": [
+        0.051127790223763146,
+        -0.06624707086959065
+      ],
+      "mean_abs_error_T": [
+        0.051127790223763146,
+        0.06624707086959065
+      ],
+      "covered": [
+        0,
+        0
+      ]
+    },
+    {
+      "method": "threshold_boundary",
+      "target": "planted_corner",
+      "width_T": 0.3,
+      "n": 24,
+      "bias_T": [
+        0.06277838269616864,
+        -0.07953361678787933
+      ],
+      "mean_abs_error_T": [
+        0.06277838269616864,
+        0.07953361678787933
+      ],
+      "covered": [
+        0,
+        0
+      ]
+    },
+    {
+      "method": "threshold_boundary",
+      "target": "planted_corner",
+      "width_T": 0.36,
+      "n": 24,
+      "bias_T": [
+        0.07563411442093308,
+        -0.09565757714184024
+      ],
+      "mean_abs_error_T": [
+        0.07563411442093308,
+        0.09565757714184024
+      ],
+      "covered": [
+        0,
+        0
+      ]
+    }
+  ]
+}

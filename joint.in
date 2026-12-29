@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Does one region hold both boundaries?</title>
+<style>
+:root{color-scheme:light dark;--ink:#17283f;--soft:#48596d;--line:#ccd6e0;--bg:#fff;--box:#f3f7fa;--thr:#a13b13;--fit:#00705d;--aim:#4d3f98;--miss:#b3123c}
+@media(prefers-color-scheme:dark){:root{--ink:#e8eef4;--soft:#b2c0ce;--line:#3b4a5a;--bg:#121a23;--box:#1b2632;--thr:#f59a72;--fit:#52cbb2;--aim:#b7abff;--miss:#ff85a1}}
+*{box-sizing:border-box}
+body{font:16px/1.45 system-ui,sans-serif;color:var(--ink);background:var(--bg);margin:18px auto;padding:0 12px;max-width:1120px}
+h1{font:normal clamp(26px,4vw,38px) Georgia,serif;margin:.1em 0 .3em}h2{font-size:1.05em;margin:1.2em 0 .3em}p{margin:.4em 0}
+.controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:8px 14px;margin:12px 0}
+label{display:block;font-size:.9em;color:var(--soft)}select,button{font:inherit;color:inherit;background:var(--box);border:1px solid var(--soft);padding:.35em .5em;border-radius:3px}
+select{width:100%}:focus-visible{outline:3px solid var(--aim);outline-offset:1px}
+#say{background:var(--box);border-left:4px solid var(--aim);padding:8px 12px}#say p{margin:.2em 0}
+#count{font-size:1.15em;font-weight:650}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr);gap:0}}
+svg{display:block;width:100%}svg text{font:13px system-ui,sans-serif;fill:var(--ink)}svg .soft{fill:var(--soft)}
+.note{font-size:.9em;color:var(--soft)}table{border-collapse:collapse;width:100%;font-size:.92em;font-variant-numeric:tabular-nums}
+th,td{padding:.3em .3em;border-bottom:1px solid var(--line);text-align:right;vertical-align:top}th:first-child,td:last-child{text-align:left}
+tr.now{background:var(--box);font-weight:650}
+@media(max-width:560px){thead{display:none}tr{display:block;padding:.4em 0;border-bottom:1px solid var(--line)}th,td{display:flex;justify-content:space-between;gap:1em;border:0;padding:.1em .3em;text-align:right!important}td::before{content:attr(data-name);color:var(--soft);font-weight:400;text-align:left}}
+</style>
+<p class="note">Simulated traces. All values precomputed.</p>
+<h1>Does one region hold both boundaries?</h1>
+<div class="controls">
+<div><label for="target">Target</label><select id="target"></select></div>
+<div><label for="family">Trace family</label><select id="family"></select></div>
+<div><label for="method">Noise in the resamples</label><select id="method"></select></div>
+<div><label for="trace">Example trace (first 12 of the family)</label><select id="trace"></select></div>
+</div>
+<div id="say" aria-live="polite"><p id="aim"></p><p id="band"></p><p id="count"></p><p id="apart"></p><p id="lost"></p></div>
+<p><button id="reset">Reset</button> <button id="save">Save shown values</button></p>
+<h2>The example trace</h2>
+<p id="one"></p>
+<svg id="sweep" role="img" aria-label="Hall resistance against field with target, estimate and box"></svg>
+<p class="note"><span style="color:var(--aim)">◇ target</span> · <span style="color:var(--thr)">● threshold estimate</span> · <span style="color:var(--fit)">■ fitted corner</span> · bar: side of the joint box</p>
+<div class="two">
+<div><h2>Both errors of every trace</h2><svg id="plane" role="img" aria-label="Right error against left error for every trace, box of the example trace"></svg>
+<p class="note" id="planenote"></p></div>
+<div><h2>Separation of the boundaries</h2><svg id="gaps" role="img" aria-label="Separation intervals minus the target separation for the first 40 traces"></svg>
+<p class="note" id="gapnote"></p></div>
+</div>
+<h2>All families for this target and method</h2>
+<table><thead><tr><th scope="col">Family</th><th scope="col">Region / traces</th><th scope="col">Both inside</th><th scope="col">Of all traces</th><th scope="col">Separation inside</th><th scope="col">Mean box, left / right (mT)</th><th scope="col">Rule for the pair</th></tr></thead><tbody id="map"></tbody></table>
+<p class="note">Rule: region for at least 90% of traces, both inside in 92–98%, 95% Wilson interval contains 95%, plateau reported on at most 5% of the line traces. 100 traces per stress family resolve only about ±5 points, so a pass there is weak.</p>
+<p class="note">Box and separation interval are two separate 95% statements. None of this applies to a measured sweep: its boundaries are unknown.</p>
+<script>
+const D=/*data*/;
+const $=id=>document.getElementById(id),mT=v=>(v/100).toFixed(2),T=v=>(v/1e5).toFixed(4);
+const fam={primary:'Primary, 650 and 950 Ω/T',slopes:'Slopes 400 and 1200 Ω/T',descending:'Falling field, 241 points',smoother:'Noise correlation 0.85',white:'Uncorrelated noise',rounded:'Rounded corners',line:'Line, no plateau',tilted:'Tilted, no plateau'};
+const short={primary:'Primary',slopes:'Slopes',descending:'Falling, 241 points',smoother:'Correlation 0.85',white:'Correlation 0',rounded:'Rounded',line:'Line',tilted:'Tilted'};
+const meth={fitted:'Estimated (main)',known:'True law (benchmark)',blocks:'Blocks of eight (archived)'};
+const how={fitted:'Box from 399 paired resamples with AR(1) noise estimated from the trace. One cutoff for both sides.',known:'Box from 399 paired resamples with the true noise law, which no real sweep provides. One cutoff for both sides.',blocks:'Box from 399 paired resamples of residual blocks of eight. One cutoff for both sides.'};
+const opt=(s,rows)=>{s.replaceChildren(...rows.map(([v,t])=>new Option(t,v)))};
+const spans=()=>$('method').value==='fitted'?[.36,0,.12,.18,.24,.3]:[.36,0];
+const spanName=w=>+w?`Threshold, ${(+w).toFixed(2)} T${+w===.36?' (main)':''}`:'Fitted corner pair';
+function targets(){const old=$('target').value;opt($('target'),spans().map(w=>[w,spanName(w)]));$('target').value=spans().map(String).includes(old)?old:'.36';if(!$('target').value)$('target').value='0.36'}
+function el(tag,at,text){const e=document.createElementNS('http://www.w3.org/2000/svg',tag);for(const k in at)e.setAttribute(k,at[k]);if(text!=null)e.textContent=text;return e}
+function mark(kind,x,y,color,r=6){return kind==='diamond'?el('path',{d:`M${x} ${y-r-2}l${r+2} ${r+2}l${-r-2} ${r+2}l${-r-2} ${-r-2}z`,fill:'none',stroke:color,'stroke-width':2.4}):kind==='square'?el('rect',{x:x-r+1,y:y-r+1,width:2*r-2,height:2*r-2,fill:color}):el('circle',{cx:x,cy:y,r:r-1,fill:color})}
+function ticks(a,b,n){const s=(b-a)/n,p=10**Math.floor(Math.log10(s)),q=[1,2,5,10].map(k=>k*p).find(k=>k>=s);const out=[];for(let v=Math.ceil(a/q-1e-9)*q;v<=b+1e-9*q;v+=q)out.push(Math.abs(v)<q/1e6?0:v);return [out,Math.max(0,-Math.floor(Math.log10(q)+1e-9))]}
+function axes(svg,b,X,Y,xr,yr,xl,yl,nx,ny){
+ const [tx,dx]=ticks(...xr,nx),[ty,dy]=ny?ticks(...yr,ny):[[],0];
+ for(const v of tx){svg.append(el('line',{x1:X(v),x2:X(v),y1:b.t,y2:b.b,stroke:'var(--line)'}),el('text',{x:X(v),y:b.b+17,'text-anchor':'middle'},v.toFixed(dx)))}
+ for(const v of ty){svg.append(el('line',{x1:b.l,x2:b.r,y1:Y(v),y2:Y(v),stroke:'var(--line)'}),el('text',{x:b.l-6,y:Y(v)+4,'text-anchor':'end'},v.toFixed(dy)))}
+ svg.append(el('text',{x:(b.l+b.r)/2,y:b.b+35,'text-anchor':'middle',class:'soft'},xl));
+ if(yl)svg.append(el('text',{x:4,y:b.t-9,class:'soft'},yl))}
+function canvas(id,h){const s=$(id),w=Math.max(260,s.parentElement.clientWidth);s.replaceChildren();s.setAttribute('viewBox',`0 0 ${w} ${h}`);s.setAttribute('height',h);return [s,w]}
+const scale=(a,b,c,d)=>v=>c+(v-a)/(b-a)*(d-c);
+function state(){const f=$('family').value,m=$('method').value,w=+$('target').value,i=+$('trace').value;const key=`${f}|${m}|${w}`;return {f,m,w,i,rows:D.rows[key],s:D.summary[key]}}
+// row: left,right,target left,target right,half left,half right,half separation,joint hit,separation hit
+function sweep(q){
+ const r=q.rows[q.i],[xs,ys]=D.traces[q.f][q.i],[svg,w]=canvas('sweep',330),col=q.w?'var(--thr)':'var(--fit)',shape=q.w?'circle':'square';
+ const b={l:52,r:w-10,t:26,b:150},y0=Math.min(...ys)/1000,y1=Math.max(...ys)/1000,X=scale(2,4,b.l,b.r),Y=scale(y0-.03,y1+.03,b.b,b.t);
+ axes(svg,b,X,Y,[2,4],[y0,y1],'Magnetic field (T)','Hall resistance (kΩ)',w<500?4:8,5);
+ xs.forEach((x,i)=>svg.append(el('circle',{cx:X(x),cy:Y(ys[i]/1000),r:1.7,fill:'var(--ink)'})));
+ for(const s of [0,1]){if(r[2+s]!=null)svg.append(el('line',{x1:X(r[2+s]/1e5),x2:X(r[2+s]/1e5),y1:b.t,y2:b.b,stroke:'var(--aim)','stroke-width':1.6,'stroke-dasharray':'3 3'}));
+  if(r[s]!=null)svg.append(mark(shape,X(r[s]/1e5),Y(12.906),col))}
+ const gap=26,half=(w-10-14-gap)/2,reach=Math.max(120,...[0,1].map(i=>{
+  const c=i?3.4:2.6;
+  return 20+1000*Math.max(Math.abs((r[i]??c*1e5)/1e5-c)+(r[i+4]??0)/1e5,Math.abs((r[i+2]??c*1e5)/1e5-c))
+ }));
+ for(const s of [0,1]){
+  const L=14+s*(half+gap),c=s?3.4:2.6,p={l:L,r:L+half,t:222,b:282},Z=scale(c-reach/1000,c+reach/1000,p.l,p.r);
+  axes(svg,p,Z,null,[c-reach/1000,c+reach/1000],null,`${s?'Right':'Left'} side (T)`,null,w<500?3:5,0);
+  const low=p.t+14,high=p.t+40;
+  if(r[2+s]!=null)svg.append(mark('diamond',Z(r[2+s]/1e5),low,'var(--aim)'));
+  if(r[4+s]!=null)svg.append(el('line',{x1:Math.max(p.l,Z((r[s]-r[4+s])/1e5)),x2:Math.min(p.r,Z((r[s]+r[4+s])/1e5)),y1:high,y2:high,stroke:col,'stroke-width':9,opacity:.4}));
+  if(r[s]!=null)svg.append(mark(shape,Z(r[s]/1e5),high,col));
+  if(r[s]==null&&r[2+s]==null)svg.append(el('text',{x:(p.l+p.r)/2,y:high-6,'text-anchor':'middle'},'nothing found'))}
+}
+function plane(q){
+ const [svg,w]=canvas('plane',330),b={l:44,r:w-10,t:26,b:285},col=q.w?'var(--thr)':'var(--fit)';
+ const pts=q.rows.map((r,i)=>({i,r,x:r[0]!=null&&r[2]!=null?(r[0]-r[2])/100:null,y:r[1]!=null&&r[3]!=null?(r[1]-r[3])/100:null})).filter(p=>p.x!=null);
+ if(!pts.length){svg.append(el('text',{x:w/2,y:150,'text-anchor':'middle'},'No target in this family'));$('planenote').textContent=q.s.targets?'No trace gave an estimate.':'Coverage is undefined without a target.';return}
+ const e=q.rows[q.i],lim=Math.max(5,...[e[4],e[5]].map(v=>v==null?0:v/100*1.1),...pts.flatMap(p=>[Math.abs(p.x),Math.abs(p.y)]))*1.08;
+ const X=scale(-lim,lim,b.l,b.r),Y=scale(-lim,lim,b.b,b.t);
+ axes(svg,b,X,Y,[-lim,lim],[-lim,lim],'Left error (mT)','Right error (mT)',w<400?4:6,6);
+ if(e[0]!=null&&e[2]!=null&&e[4]!=null){const x=(e[0]-e[2])/100,y=(e[1]-e[3])/100;const x0=Math.max(-lim,x-e[4]/100),x1=Math.min(lim,x+e[4]/100),y0=Math.max(-lim,y-e[5]/100),y1=Math.min(lim,y+e[5]/100);
+  svg.append(el('rect',{x:X(x0),y:Y(y1),width:X(x1)-X(x0),height:Y(y0)-Y(y1),fill:col,opacity:.16,stroke:col}))}
+ for(const p of pts){const x=X(p.x),y=Y(p.y);if(p.r[7]===0)svg.append(el('path',{d:`M${x-5} ${y-5}l10 10M${x-5} ${y+5}l10 -10`,stroke:'var(--miss)','stroke-width':2.2,class:'missed'}));else if(p.r[7]===1)svg.append(el('circle',{cx:x,cy:y,r:2.6,fill:col,opacity:.55}));else svg.append(el('rect',{x:x-4,y:y-4,width:8,height:8,fill:'none',stroke:'var(--soft)','stroke-width':1.6}))}
+ const p=pts.find(p=>p.i===q.i);if(p)svg.append(el('circle',{cx:X(p.x),cy:Y(p.y),r:8,fill:'none',stroke:'var(--ink)','stroke-width':2}));
+ svg.append(mark('diamond',X(0),Y(0),'var(--aim)'));
+ $('planenote').textContent=`Dot: both inside. Cross: at least one outside. Open square: estimate without a region. Ring and box: the example trace. Its box holds both when it covers the diamond at zero.${q.w?' Threshold estimates sit on field samples, so points overlap.':''}`}
+function gaps(q){
+ const [svg,w]=canvas('gaps',330),b={l:14,r:w-10,t:26,b:285},rows=q.rows.slice(0,40),col=q.w?'var(--thr)':'var(--fit)';
+ const v=rows.map(r=>r[6]==null||r[2]==null?null:{d:(r[1]-r[0]-r[3]+r[2])/100,h:r[6]/100,ok:r[8]});
+ if(!q.s.targets||!v.some(Boolean)){svg.append(el('text',{x:w/2,y:150,'text-anchor':'middle'},q.s.targets?'No interval':'No target in this family'));$('gapnote').textContent='';return}
+ const lim=1.05*Math.max(1,...v.filter(Boolean).map(z=>Math.abs(z.d)+z.h)),X=scale(-lim,lim,b.l,b.r);
+ axes(svg,b,X,null,[-lim,lim],null,'Separation minus target (mT)','First 40 traces, one line each',w<400?4:6,0);
+ svg.append(el('line',{x1:X(0),x2:X(0),y1:b.t,y2:b.b,stroke:'var(--aim)','stroke-width':2.4}));
+ v.forEach((z,i)=>{const y=b.t+(i+.5)*(b.b-b.t)/40;if(!z)return svg.append(el('text',{x:b.l,y:y+4},'×'));svg.append(el('line',{x1:X(z.d-z.h),x2:X(z.d+z.h),y1:y,y2:y,stroke:z.ok?col:'var(--miss)','stroke-width':z.ok?2.4:4,'stroke-dasharray':z.ok?'none':'5 3'}))});
+ $('gapnote').textContent=`Dashed: target outside. × at the edge: no interval. The mean target separation is ${q.s.target_separation_mT.toFixed(1)} mT.`}
+const frac=p=>p.n?`${p.count}/${p.n}`:'undefined';
+const pct=p=>p.n?`${(100*p.rate).toFixed(1)}% (${(100*p.wilson95[0]).toFixed(1)}–${(100*p.wilson95[1]).toFixed(1)}%)`:'';
+function why(s){if(!s.decision)return s.estimates.count?`no corner exists; pair still reported on ${frac(s.estimates)}`:'nothing reported';const d=s.decision.joint;return d.recommended?'passes':'fails: '+[['availability','too few regions'],['coverage','outside 92–98%'],['nominal','95% excluded'],['false_detections','false plateaus']].filter(k=>!d[k[0]]).map(k=>k[1]).join(', ')}
+function draw(){
+ const q=state(),s=q.s,r=q.rows[q.i],j=s.joint.given_interval,g=s.width.given_interval;
+ $('aim').textContent='Target: '+(q.w?`first and last field sample accepted by the flatness rule on the clean trace, ${q.w.toFixed(2)} T span.`:q.f==='rounded'?'none. Rounded ramps have no corner.':['line','tilted'].includes(q.f)?'none. This control has no plateau under the flatness rule.':'the planted corners at 2.6 and 3.4 T.')+(q.w&&!s.targets?' It accepts nothing here.':'');
+ $('band').textContent='Region: '+how[q.m];
+ $('count').textContent=j.n?`Both inside: ${frac(j)}, ${pct(j)}`:s.targets?'No region in this family.':'Coverage undefined: there is no target.';
+ $('apart').textContent=g.n?`Separation inside its own interval: ${frac(g)}, ${pct(g)}. Separate percentile intervals on these resamples, both inside: ${frac(s.separate.given_interval)}.`:'';
+ $('lost').textContent=`Without a region: ${s.n-s.intervals.count} of ${s.n} traces. Without an estimate: ${s.n-s.estimates.count} of ${s.n}.`;
+ $('one').textContent=`Seed ${D.first[q.f]+q.i}. `+(r[0]==null?'No plateau reported.':`Estimate ${T(r[0])} and ${T(r[1])} T, `+(r[4]==null?'no region.':`box ±${mT(r[4])} and ±${mT(r[5])} mT, separation ${((r[1]-r[0])/100).toFixed(2)} ± ${mT(r[6])} mT.`))+(r[2]==null?'':` Target ${T(r[2])} and ${T(r[3])} T, ${r[7]==null?'not scored':r[7]?'both inside':'not both inside'}.`);
+ sweep(q);plane(q);gaps(q);
+ $('map').replaceChildren(...Object.keys(fam).map(f=>{const s=D.summary[`${f}|${q.m}|${q.w}`],tr=document.createElement('tr');if(f===q.f)tr.className='now';
+  const h=document.createElement('th');h.scope='row';h.textContent=short[f];tr.append(h);const L=s.mean_length_mT;
+  [['Region / traces',frac(s.intervals)],['Both inside',frac(s.joint.given_interval)],['Of all traces',frac(s.joint.all_traces)],['Separation inside',frac(s.width.given_interval)],['Mean box, left / right (mT)',L.left==null?'none':`${L.left.toFixed(1)} / ${L.right.toFixed(1)}`],['Rule for the pair',why(s)]].forEach(([n,t])=>{const d=document.createElement('td');d.dataset.name=n;d.textContent=t;tr.append(d)});return tr}))}
+opt($('family'),Object.entries(fam));opt($('method'),Object.entries(meth));targets();
+function names(){const f=$('family').value,old=$('trace').value||'0';opt($('trace'),D.traces[f].map((_,i)=>[i,`Seed ${D.first[f]+i}`]));$('trace').value=old}
+names();
+$('method').onchange=()=>{targets();draw()};$('family').onchange=()=>{names();draw()};$('target').onchange=$('trace').onchange=draw;
+$('reset').onclick=()=>{$('family').value='primary';$('method').value='fitted';targets();$('target').value='0.36';names();$('trace').value='0';draw()};
+$('save').onclick=()=>{const q=state(),r=q.rows[q.i],t=v=>v==null?null:v/1e5,a=document.createElement('a');
+ a.href=URL.createObjectURL(new Blob([JSON.stringify({simulated:true,family:q.f,method:q.m,span_T:q.w,summary:q.s,example:{seed:D.first[q.f]+q.i,left_T:t(r[0]),right_T:t(r[1]),target_left_T:t(r[2]),target_right_T:t(r[3]),box_half_left_T:t(r[4]),box_half_right_T:t(r[5]),separation_half_T:t(r[6]),both_inside:r[7]==null?null:!!r[7],separation_inside:r[8]==null?null:!!r[8]}},null,1)],{type:'application/json'}));
+ a.download=`joint-${q.f}-${q.m}-${q.w}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+let wide=innerWidth;addEventListener('resize',()=>{if(innerWidth!==wide){wide=innerWidth;draw()}});
+draw();
+</script></html>

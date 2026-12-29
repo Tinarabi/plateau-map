@@ -1,0 +1,43 @@
+{
+  "source": "10.5281/zenodo.12747633",
+  "license": "CC BY 4.0",
+  "sha256": "ccb136313d91d1d03cc9e7cd2f46601b72a8c00d4619da0380a561a192762f93",
+  "traces": [
+    {
+      "member": "Fig.1/Fig. 1b/1321-210629115749-Hall Trace 0T to -1T 0.005As.txt",
+      "rows": 5009,
+      "distinct_field_settings": 1,
+      "B_set_T": -1.0,
+      "Rxy_first_ohm": -25510.609550551555,
+      "Rxy_last_ohm": 25312.59462751272,
+      "decision": "exclude, no calibrated field per row"
+    },
+    {
+      "member": "Fig.1/Fig. 1b/1322-210629122947-Hall Trace -1T to 0T 0.005As.txt",
+      "rows": 5009,
+      "distinct_field_settings": 1,
+      "B_set_T": 0.0,
+      "Rxy_first_ohm": 25320.3113187356,
+      "Rxy_last_ohm": 25335.461048282614,
+      "decision": "exclude, no calibrated field per row"
+    },
+    {
+      "member": "Fig.1/Fig. 1b/1324-210629130357-Hall Trace 0T to +1T 0.005As.txt",
+      "rows": 5013,
+      "distinct_field_settings": 1,
+      "B_set_T": 1.0,
+      "Rxy_first_ohm": 25395.64776581607,
+      "Rxy_last_ohm": -25382.255302948764,
+      "decision": "exclude, no calibrated field per row"
+    },
+    {
+      "member": "Fig.1/Fig. 1b/1325-210629133555-Hall Trace +1T to 0T 0.005As.txt",
+      "rows": 5007,
+      "distinct_field_settings": 1,
+      "B_set_T": 0.0,
+      "Rxy_first_ohm": -25452.090167139846,
+      "Rxy_last_ohm": -25482.422242359324,
+      "decision": "exclude, no calibrated field per row"
+    }
+  ]
+}

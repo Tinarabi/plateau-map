@@ -1,0 +1,163 @@
+{
+ "added_after_results": true,
+ "simulated": true,
+ "target": "fitted corner pair",
+ "streams": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "cells": [
+  {
+   "family": "C1",
+   "method": "fitted",
+   "n": 64,
+   "counts": [
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62,
+    62
+   ],
+   "streams_inside_band": 10
+  },
+  {
+   "family": "C1",
+   "method": "blocks",
+   "n": 64,
+   "counts": [
+    60,
+    61,
+    62,
+    62,
+    60,
+    59,
+    61,
+    61,
+    60,
+    60
+   ],
+   "streams_inside_band": 10
+  },
+  {
+   "family": "C2",
+   "method": "fitted",
+   "n": 64,
+   "counts": [
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64,
+    64
+   ],
+   "streams_inside_band": 0
+  },
+  {
+   "family": "C2",
+   "method": "blocks",
+   "n": 64,
+   "counts": [
+    58,
+    59,
+    60,
+    58,
+    58,
+    58,
+    57,
+    57,
+    59,
+    58
+   ],
+   "streams_inside_band": 3
+  },
+  {
+   "family": "C3",
+   "method": "fitted",
+   "n": 64,
+   "counts": [
+    63,
+    62,
+    62,
+    62,
+    63,
+    62,
+    62,
+    63,
+    62,
+    62
+   ],
+   "streams_inside_band": 7
+  },
+  {
+   "family": "C3",
+   "method": "blocks",
+   "n": 64,
+   "counts": [
+    57,
+    59,
+    59,
+    59,
+    59,
+    58,
+    59,
+    58,
+    58,
+    59
+   ],
+   "streams_inside_band": 6
+  },
+  {
+   "family": "C4",
+   "method": "fitted",
+   "n": 64,
+   "counts": [
+    59,
+    59,
+    59,
+    58,
+    58,
+    58,
+    59,
+    59,
+    59,
+    58
+   ],
+   "streams_inside_band": 6
+  },
+  {
+   "family": "C4",
+   "method": "blocks",
+   "n": 64,
+   "counts": [
+    44,
+    44,
+    44,
+    43,
+    44,
+    45,
+    46,
+    44,
+    44,
+    45
+   ],
+   "streams_inside_band": 0
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "study": "P001",
+ "target_level": "plateau.TARGET",
+ "grid_formula": "x = linspace(2,4,n_samples); interior points jittered by uniform(-0.003,0.003) T. clean = plateau.ramp(x,left,right,plateau.TARGET,m1,m2) + tilt*(clip(x,left,right)-(left+right)/2). Observed y = clean + noise, noise indexed in ascending-field sweep order.",
+ "methods": [
+  "fitted",
+  "blocks"
+ ],
+ "spans_T": [
+  0,
+  0.36
+ ],
+ "resamples": 399,
+ "conditions": [
+  {
+   "id": "C1",
+   "role": "easy control: small white Gaussian noise",
+   "n_samples": 161,
+   "left_T": 2.54,
+   "right_T": 3.47,
+   "m1_ohm_per_T": 780,
+   "m2_ohm_per_T": 870,
+   "tilt_ohm_per_T": 0,
+   "corner_target_defined": true,
+   "noise_formula": "noise_i = s*e_i, e_i~N(0,1) independent.",
+   "noise_parameters": {
+    "s": 1.7
+   }
+  },
+  {
+   "id": "C2",
+   "role": "held-out second-order autoregression",
+   "n_samples": 161,
+   "left_T": 2.47,
+   "right_T": 3.33,
+   "m1_ohm_per_T": 690,
+   "m2_ohm_per_T": 910,
+   "tilt_ohm_per_T": 0,
+   "corner_target_defined": true,
+   "noise_formula": "z_i = a1*z_{i-1} + a2*z_{i-2} + e_i, e~N(0,1); discard 500 burn-in samples; noise = s*z/sqrt((1-a2)/((1+a2)*((1-a2)^2-a1^2))).",
+   "noise_parameters": {
+    "a1": 0.93,
+    "a2": -0.37,
+    "s": 3.2
+   }
+  },
+  {
+   "id": "C3",
+   "role": "held-out heavy-tailed innovations",
+   "n_samples": 161,
+   "left_T": 2.66,
+   "right_T": 3.52,
+   "m1_ohm_per_T": 610,
+   "m2_ohm_per_T": 730,
+   "tilt_ohm_per_T": 0,
+   "corner_target_defined": true,
+   "noise_formula": "z_i = rho*z_{i-1} + sqrt(1-rho^2)*s*t_i*sqrt((nu-2)/nu), t_i~Student t(nu) independent; discard 500 burn-in samples; noise = z.",
+   "noise_parameters": {
+    "rho": 0.57,
+    "nu": 2.6,
+    "s": 3.1
+   }
+  },
+  {
+   "id": "C4",
+   "role": "held-out field-dependent noise level",
+   "n_samples": 161,
+   "left_T": 2.51,
+   "right_T": 3.29,
+   "m1_ohm_per_T": 720,
+   "m2_ohm_per_T": 840,
+   "tilt_ohm_per_T": 0,
+   "corner_target_defined": true,
+   "noise_formula": "z_1 = s*e_1; z_i = rho*z_{i-1} + sqrt(1-rho^2)*s*e_i; e~N(0,1); noise_i = z_i*exp(k*(x_i-3)) with k in 1/T.",
+   "noise_parameters": {
+    "rho": 0.72,
+    "s": 3.4,
+    "k": 0.78
+   }
+  },
+  {
+   "id": "C5",
+   "role": "borderline: telegraph switching with shallow ramps",
+   "n_samples": 161,
+   "left_T": 2.57,
+   "right_T": 3.43,
+   "m1_ohm_per_T": 310,
+   "m2_ohm_per_T": 360,
+   "tilt_ohm_per_T": 0,
+   "corner_target_defined": true,
+   "noise_formula": "noise_i = a*T_i + s*e_i; T_1 = +1 or -1 with equal chance; T_i = -T_{i-1} with probability q, else T_{i-1}; e~N(0,1).",
+   "noise_parameters": {
+    "a": 3.7,
+    "q": 0.07,
+    "s": 1.4
+   }
+  },
+  {
+   "id": "C6",
+   "role": "may vanish: slow wander comparable to the sweep features",
+   "n_samples": 161,
+   "left_T": 2.63,
+   "right_T": 3.38,
+   "m1_ohm_per_T": 570,
+   "m2_ohm_per_T": 660,
+   "tilt_ohm_per_T": 0,
+   "corner_target_defined": true,
+   "noise_formula": "noise = u + v, independent stationary Gaussian AR(1) sequences with lag-one coefficients rho_u, rho_v and standard deviations s_u, s_v.",
+   "noise_parameters": {
+    "rho_u": 0.97,
+    "s_u": 3.6,
+    "rho_v": 0.35,
+    "s_v": 1.8
+   }
+  },
+  {
+   "id": "C7",
+   "role": "borderline definition: plateau tilt close to the flatness limit",
+   "n_samples": 161,
+   "left_T": 2.49,
+   "right_T": 3.41,
+   "m1_ohm_per_T": 740,
+   "m2_ohm_per_T": 830,
+   "tilt_ohm_per_T": 136,
+   "corner_target_defined": false,
+   "noise_formula": "z_1 = s*e_1; z_i = rho*z_{i-1} + sqrt(1-rho^2)*s*e_i; e~N(0,1); noise = z.",
+   "noise_parameters": {
+    "rho": 0.61,
+    "s": 2.9
+   }
+  }
+ ],
+ "seeds": [
+  301373,
+  320038,
+  334682,
+  338292,
+  345298,
+  356666,
+  359587,
+  364782,
+  380687,
+  407306,
+  409242,
+  418350,
+  422723,
+  422923,
+  429966,
+  437543,
+  451162,
+  460969,
+  469574,
+  470038,
+  484138,
+  499595,
+  508344,
+  528878,
+  548959,
+  562832,
+  566336,
+  621490,
+  634903,
+  686539,
+  703119,
+  704537,
+  705320,
+  710715,
+  719148,
+  724089,
+  741069,
+  746613,
+  747943,
+  761717,
+  762250,
+  776061,
+  780958,
+  786710,
+  796271,
+  798231,
+  803384,
+  808389,
+  808566,
+  818672,
+  823938,
+  829767,
+  836311,
+  843625,
+  861842,
+  895260,
+  907241,
+  909431,
+  913636,
+  950289,
+  952270,
+  971326,
+  973852,
+  997854
+ ],
+ "measured_sweep": {
+  "available": false,
+  "note": "No separately annotated measured sweep with independent boundaries is among the repository material seen; settings cannot create one. This part of the Phase 4 test is not served and measured rows get no coverage statement."
+ },
+ "units": {
+  "left_T": "T",
+  "right_T": "T",
+  "m1_ohm_per_T": "ohm/T",
+  "m2_ohm_per_T": "ohm/T",
+  "tilt_ohm_per_T": "ohm/T",
+  "s": "ohm",
+  "s_u": "ohm",
+  "s_v": "ohm",
+  "a": "ohm",
+  "k": "1/T",
+  "rho": "dimensionless",
+  "a1": "dimensionless",
+  "a2": "dimensionless",
+  "nu": "degrees of freedom",
+  "q": "probability per sample",
+  "spans_T": "T"
+ },
+ "reasons": "Held-out noise laws (second-order autoregression, heavy tails, field-dependent level, telegraph switching, two time scales) on new corner positions and slopes, with a white-noise control, shallow and tilted borderline cases, and slow wander where joint coverage may break down."
+}

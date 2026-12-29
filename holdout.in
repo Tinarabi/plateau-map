@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Held-out plateau boundaries</title>
+<style>
+:root{--bg:#fbfaf7;--fg:#1d2730;--mute:#56636f;--line:#c9ced3;--data:#33566f;--thr:#a13b13;--cor:#00705d;--tru:#4d3f98;--warn:#fff0d6}
+@media (prefers-color-scheme:dark){:root{--bg:#14181c;--fg:#e8e6e1;--mute:#a7b2bc;--line:#3a444d;--data:#8fb8d6;--thr:#ff9a73;--cor:#5fd3b8;--tru:#c2b5ff;--warn:#3a2d12}}
+*{box-sizing:border-box}
+body{margin:0 auto;max-width:68rem;padding:1rem;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,sans-serif}
+h1{font-size:1.5rem;line-height:1.2}h2{font-size:1.15rem;margin-top:1.6rem}
+.controls{display:flex;flex-wrap:wrap;gap:.8rem}
+label{display:flex;flex-direction:column;font-size:.85rem;color:var(--mute);min-width:0;max-width:100%}
+select,input,button{font:inherit;color:var(--fg);background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:.25rem .4rem;max-width:100%}
+input[type=range]{padding:0}
+.box{border:1px solid var(--line);border-radius:6px;padding:.7rem 1rem;margin:.8rem 0}
+.warn{background:var(--warn)}
+svg{width:100%;height:auto;display:block}
+svg text{fill:var(--fg);font-size:12px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;font-size:.85rem;width:100%}
+th,td{border-bottom:1px solid var(--line);padding:.25rem .4rem;text-align:left;vertical-align:top}
+#strip{display:flex;flex-wrap:wrap;gap:2px}
+#strip span{width:1.35rem;height:1.35rem;border:1px solid var(--line);border-radius:3px;text-align:center;font-size:.8rem;line-height:1.25rem}
+#strip .hit{background:var(--cor);color:var(--bg)}#strip .miss{background:var(--thr);color:var(--bg)}
+a{color:var(--cor)}
+</style>
+</head>
+<body>
+<h1>Where does a plateau start and end, and how sure is the box?</h1>
+<noscript><p>This page needs JavaScript. The main result is in <a href="coverage.svg">this figure</a>.</p></noscript>
+<p><strong>Everything here is simulated.</strong> Planted corners are known only because the traces are made. No measured sweep appears on this page, and nothing here is a coverage for one.</p>
+<form id="form" class="controls" onsubmit="return false">
+<label>Condition<select id="cond"></select></label>
+<label>Target<select id="target"><option value="0">Corner pair (fitted)</option><option value="0.36">Threshold pair (rule)</option></select></label>
+<label>Resampling<select id="method"><option value="fitted">fitted noise model</option><option value="blocks">residual blocks</option></select></label>
+<label>Smoothing span <output id="spanText"></output><input id="span" type="range" min="0" max="4" step="1" value="4"></label>
+<label>Example trace <output id="seedText"></output><input id="trace" type="range" min="0" max="7" step="1" value="0"></label>
+<label>&nbsp;<button type="reset" id="reset">Reset</button></label>
+<label>&nbsp;<button type="button" id="save">Download this cell</button></label>
+</form>
+<div class="box" id="verdict" aria-live="polite"></div>
+<h2>One simulated trace</h2>
+<svg id="plot" viewBox="0 0 640 390" role="img" aria-label="Simulated trace with corner and threshold markers"></svg>
+<p id="markers"></p>
+<h2>All 64 traces of this cell</h2>
+<p>Filled: both boundaries in the box. L, R, B: left, right or both outside. ×: no box. ?: no true target.</p>
+<div id="strip"></div>
+<h2>Every condition, for this target and resampling</h2>
+<div class="scroll"><table id="all"></table></div>
+<p>Each rate has its 95% binomial (Wilson) interval. With 64 traces that interval is about ±5 points near 95%, so only a large failure can show. L1–L7 and R1 were added after the settings were opened and are not part of the sealed test.</p>
+<script>
+const D=/*data*/;
+/*tally-start*/
+const TIE=1e-9;
+function wilson(k,n){if(!n)return null;const z=1.959963984540054,p=k/n,d=1+z*z/n,c=(p+z*z/(2*n))/d,h=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n))/d;return [Math.max(0,c-h),Math.min(1,c+h)]}
+function judge(r){const [,,,a,b,lo,hi,lo2,hi2,w0,w1]=r;if(a===null||lo===null)return null;
+ const L=lo-TIE<=a&&a<=hi+TIE,R=lo2-TIE<=b&&b<=hi2+TIE;return {left:L,right:R,width:w0-TIE<=b-a&&b-a<=w1+TIE}}
+function tally(rows){const t={n:rows.length,targets:0,boxes:0,valid:0,joint:0,width:0,why:[0,0,0,0],lengths:[0,0,0]};
+ for(const r of rows){t.why[r[11]]++;if(r[3]!==null)t.targets++;if(r[5]!==null){t.boxes++;[[5,6],[7,8],[9,10]].forEach(([i,j],k)=>t.lengths[k]+=1000*(r[j]-r[i]))}
+  const e=judge(r);if(e){t.valid++;if(e.left&&e.right)t.joint++;if(e.width)t.width++}}
+ t.lengths=t.boxes?t.lengths.map(v=>v/t.boxes):null;return t}
+/*tally-end*/
+const $=id=>document.getElementById(id),SPANS=['0.12','0.18','0.24','0.3','0.36'];
+const rate=(k,n)=>{if(!n)return 'undefined';const w=wilson(k,n);return `${k}/${n} (${(100*k/n).toFixed(1)}%, ${(100*w[0]).toFixed(1)}–${(100*w[1]).toFixed(1)}%)`};
+for(const c of D.conditions){const o=document.createElement('option');o.value=c.id;o.textContent=`${c.id}${c.added?' (added)':''}: ${c.label}`;$('cond').append(o)}
+$('cond').value='C6';$('cond').querySelector('[value=C6]').defaultSelected=true;
+const key=c=>`${c}|${$('method').value}|${$('target').value}`;
+function draw(){
+ const c=$('cond').value,target=$('target').value,span=SPANS[$('span').value],rows=D.rows[key(c)],t=tally(rows),k=+$('trace').value,tr=D.traces[c][k],row=rows[k];
+ $('spanText').textContent=span+' T';$('seedText').textContent=`seed ${tr.seed}`;
+ const corner=target==='0',other=!corner&&span!=='0.36';
+ let head=other?`<p><strong>No held-out coverage at a ${span} T span.</strong> The sealed test computed the threshold box only at 0.36 T. The markers below move; the counts are withheld.</p>`:
+  `<p><strong>Both boundaries in the box: ${rate(t.joint,t.valid)}</strong> of traces with a box and a target.<br>Over every trace with a target: ${rate(t.joint,t.targets)}.<br>Separation inside its interval: ${rate(t.width,t.valid)}; over every trace with a target ${rate(t.width,t.targets)}.</p>`+
+  `<p>Box available on ${t.boxes}/${t.n}. Unavailable: ${t.why[1]} no fit, ${t.why[2]} no estimate, ${t.why[3]} too few resamples.`+
+  (t.lengths?` Mean widths: left ${t.lengths[0].toFixed(1)}, right ${t.lengths[1].toFixed(1)}, separation ${t.lengths[2].toFixed(1)} mT.`:'')+`</p>`+
+  (t.targets?'':'<p>No corner target is defined here, so coverage is undefined. A returned box does not show that a corner exists.</p>');
+ const rateNow=t.valid?t.joint/t.valid:null;
+ if(!other&&rateNow!==null&&(rateNow>.98||rateNow<.92))head+=`<p>${rateNow>.98?'Above':'Below'} the 92–98% band fixed beforehand. A shortfall or excess of a few traces cannot be told apart from 95%.</p>`;
+ $('verdict').innerHTML=head;$('verdict').classList.toggle('warn',other||!t.targets||(t.valid?t.joint/t.valid<.92||t.joint/t.valid>.98||t.boxes<.9*t.n:true));
+ const W=Math.max(270,Math.round($('plot').clientWidth)||640),X=v=>50+(v-2)*(W-65)/2,lo=Math.min(...tr.y),hi=Math.max(...tr.y),Y=v=>250-(v-lo)/(hi-lo)*235;
+ const path=v=>v.map((y,i)=>(i?'L':'M')+X(tr.x[i]).toFixed(1)+' '+Y(y).toFixed(1)).join('');
+ let s=`<path d="${path(tr.y)}" fill="none" stroke="var(--data)" stroke-width="1.5"/><path d="${path(tr.clean)}" fill="none" stroke="var(--mute)" stroke-dasharray="5 4"/>`;
+ for(const v of [2,2.5,3,3.5,4])s+=`<text x="${X(v)}" y="268" text-anchor="middle">${v}</text>`;
+ s+=`<text x="${W/2}" y="282" text-anchor="middle">Magnetic field (T), simulated</text><text x="4" y="12">${hi.toFixed(0)} Ω</text><text x="4" y="250">${lo.toFixed(0)}</text>`;
+ const th=tr.threshold[span];
+ for(const [edges,color,shape] of [[tr.corner,'var(--cor)','c'],[th,'var(--thr)','t']])if(edges)for(const e of edges){const x=X(e),y=shape==='c'?20:40;
+  s+=`<line x1="${x}" x2="${x}" y1="${y}" y2="250" stroke="${color}" stroke-width="1.5"${shape==='t'?' stroke-dasharray="2 3"':''}/>`+
+  (shape==='c'?`<circle cx="${x}" cy="${y}" r="6" fill="${color}"/>`:`<path d="M${x-7} ${y+6}L${x} ${y-7}L${x+7} ${y+6}Z" fill="${color}"/>`)}
+ if(other||row[5]===null)s+=`<text x="${W/2}" y="330" text-anchor="middle">${other?'No box at this span':'No box for this trace'}</text>`;
+ else{const truth=row[3]!==null,sides=[[5,6,1,3],[7,8,2,4]].map(([i,j,e,t])=>{const z=truth?row[t]:row[e];return [1000*(row[i]-z),1000*(row[j]-z),1000*(row[e]-z)]}),
+  M=1.15*Math.max(...sides.flat().map(Math.abs),1),Z=v=>50+(v+M)/(2*M)*(W-65);
+  s+=`<text x="${W/2}" y="304" text-anchor="middle">${truth?'Box minus true target (mT), zoomed':'Box minus estimate (mT): no true target'}</text>`;
+  sides.forEach(([l,h,at],k)=>{const y=322+22*k;s+=`<text x="4" y="${y+4}">${k?'Right':'Left'}</text><rect x="${Z(l)}" y="${y-5}" width="${Math.max(2,Z(h)-Z(l))}" height="10" fill="${corner?'var(--cor)':'var(--thr)'}"/><circle cx="${Z(at)}" cy="${y}" r="4" fill="var(--fg)"/>`});
+  s+=`<line x1="${Z(0)}" x2="${Z(0)}" y1="312" y2="356" stroke="var(--tru)" stroke-width="2"${truth?'':' stroke-dasharray="3 3"'}/>`;
+  for(const v of [-M/1.15,0,M/1.15])s+=`<text x="${Z(v)}" y="374" text-anchor="middle">${v.toFixed(1)}</text>`}
+ $('plot').setAttribute('viewBox',`0 0 ${W} 390`);$('plot').innerHTML=s;
+ const f=e=>e?e.map(v=>v.toFixed(4)).join(' and ')+' T':'unavailable';
+ $('markers').innerHTML=`<span style="color:var(--cor)">● Fitted corners</span>: ${f(tr.corner)}. <span style="color:var(--thr)">▲ Threshold boundaries at ${span} T</span>: ${f(th)}. Dashed grey: noiseless signal.`;
+ $('strip').innerHTML=other?'<p>Withheld at this span.</p>':rows.map(r=>{const e=judge(r);let cls='',m='×',word='no box';
+  if(r[5]!==null&&r[3]===null){m='?';word='box, no true target'}else if(e){if(e.left&&e.right){cls='hit';m='✓';word='both inside'}else{cls='miss';m=e.left?'R':e.right?'L':'B';word={R:'right outside',L:'left outside',B:'both outside'}[m]}}
+  return `<span class="${cls}" title="seed ${r[0]}: ${word}" aria-label="seed ${r[0]}: ${word}" role="img">${m}</span>`}).join('');
+ $('all').innerHTML=other?'<tr><td>Withheld at this span.</td></tr>':'<tr><th>Condition</th><th>Box available</th><th>Both boundaries</th><th>Separation</th></tr>'+D.conditions.map(d=>{const u=tally(D.rows[key(d.id)]);
+  return `<tr><td>${d.id}${d.added?' (added)':''}<br>${d.label}</td><td>${u.boxes}/${u.n}</td><td>${rate(u.joint,u.valid)}</td><td>${rate(u.width,u.valid)}</td></tr>`}).join('');
+}
+$('form').addEventListener('input',draw);$('form').addEventListener('reset',()=>setTimeout(draw));
+$('save').onclick=()=>{const c=$('cond').value,a=document.createElement('a');
+ const out={simulated:true,condition:c,method:$('method').value,span_T:+$('target').value,columns:['seed','left_T','right_T','target_left_T','target_right_T','low_left_T','high_left_T','low_right_T','high_right_T','low_width_T','high_width_T','reason_code'],reason_codes:['box','no fit','no estimate','too few resamples'],rows:D.rows[key(c)]};
+ a.href=URL.createObjectURL(new Blob([JSON.stringify(out)],{type:'application/json'}));a.download=`plateau-${c}-${out.method}-${out.span_T}.json`;a.click()};
+addEventListener('resize',draw);
+draw();
+</script>
+</body>
+</html>

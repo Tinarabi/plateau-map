@@ -1,0 +1,97 @@
+{
+ "conditions": [
+  {
+   "id": "L1",
+   "role": "no plateau, noise of C1",
+   "shape": "line",
+   "n_samples": 161,
+   "corner_target_defined": false,
+   "noise_parameters": {
+    "s": 1.7
+   }
+  },
+  {
+   "id": "L2",
+   "role": "no plateau, noise of C2",
+   "shape": "line",
+   "n_samples": 161,
+   "corner_target_defined": false,
+   "noise_parameters": {
+    "a1": 0.93,
+    "a2": -0.37,
+    "s": 3.2
+   }
+  },
+  {
+   "id": "L3",
+   "role": "no plateau, noise of C3",
+   "shape": "line",
+   "n_samples": 161,
+   "corner_target_defined": false,
+   "noise_parameters": {
+    "rho": 0.57,
+    "nu": 2.6,
+    "s": 3.1
+   }
+  },
+  {
+   "id": "L4",
+   "role": "no plateau, noise of C4",
+   "shape": "line",
+   "n_samples": 161,
+   "corner_target_defined": false,
+   "noise_parameters": {
+    "rho": 0.72,
+    "s": 3.4,
+    "k": 0.78
+   }
+  },
+  {
+   "id": "L5",
+   "role": "no plateau, noise of C5",
+   "shape": "line",
+   "n_samples": 161,
+   "corner_target_defined": false,
+   "noise_parameters": {
+    "a": 3.7,
+    "q": 0.07,
+    "s": 1.4
+   }
+  },
+  {
+   "id": "L6",
+   "role": "no plateau, noise of C6",
+   "shape": "line",
+   "n_samples": 161,
+   "corner_target_defined": false,
+   "noise_parameters": {
+    "rho_u": 0.97,
+    "s_u": 3.6,
+    "rho_v": 0.35,
+    "s_v": 1.8
+   }
+  },
+  {
+   "id": "L7",
+   "role": "no plateau, noise of C7",
+   "shape": "line",
+   "n_samples": 161,
+   "corner_target_defined": false,
+   "noise_parameters": {
+    "rho": 0.61,
+    "s": 2.9
+   }
+  },
+  {
+   "id": "R1",
+   "role": "rounded corners, no exact corner",
+   "shape": "rounded",
+   "n_samples": 161,
+   "corner_target_defined": false,
+   "noise_parameters": {
+    "rho": 0.65,
+    "s": 3.0
+   }
+  }
+ ]
+}

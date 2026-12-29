@@ -1,0 +1,25 @@
+field_T,contacts,method,width_V,flag,left_V,right_V,raw_index_left,raw_index_right,lo_left_V,hi_left_V,lo_right_V,hi_right_V,valid,interval_kind
+18,15to3,segmented_corner,0,exploratory,-1.9381451750121212,-1.6259462627970909,24920,24941,-1.9522609445696175,-1.9198722365497332,-1.6459824518459716,-1.60715321549273,199,exploratory residual percentiles
+18,15to3,threshold_boundary,0.09,exploratory · unstable,-1.86,-1.665,24925,24938,,,,,95,
+18,15to3,threshold_boundary,0.12,exploratory · unstable,-1.905,-1.68,24922,24937,,,,,85,
+18,15to3,threshold_boundary,0.15,exploratory · unstable,-1.89,-1.695,24923,24936,,,,,85,
+18,15to3,threshold_boundary,0.18,exploratory · unstable,-1.89,-1.695,24923,24936,,,,,92,
+18,15to3,threshold_boundary,0.21,exploratory · unstable,-1.89,-1.71,24923,24935,,,,,101,
+18,14to7,segmented_corner,0,exploratory,-1.9491514100894514,-1.6333801973421769,24919,24940,-1.9630509188375362,-1.9287250122068622,-1.6575434056732916,-1.6138441834839643,199,exploratory residual percentiles
+18,14to7,threshold_boundary,0.09,exploratory · unstable,-1.77,-1.68,24931,24937,,,,,64,
+18,14to7,threshold_boundary,0.12,exploratory · unstable,-1.8,-1.695,24929,24936,,,,,70,
+18,14to7,threshold_boundary,0.15,exploratory · unstable,-1.8,-1.695,24929,24936,,,,,70,
+18,14to7,threshold_boundary,0.18,exploratory · unstable,-1.8,-1.71,24929,24935,,,,,68,
+18,14to7,threshold_boundary,0.21,undecidable,,,,,,,,,76,
+19,15to3,segmented_corner,0,exploratory,-2.073676159413965,-1.768244159979761,27114,27139,-2.081757790770921,-2.064656444256409,-1.7810548540724798,-1.756812888431782,199,exploratory residual percentiles
+19,15to3,threshold_boundary,0.09,exploratory · unstable,-2.025,-1.8,27118,27136,,,,,108,
+19,15to3,threshold_boundary,0.12,exploratory · unstable,-2.025,-1.8125,27118,27135,,,,,115,
+19,15to3,threshold_boundary,0.15,exploratory · unstable,-2.0125,-1.825,27119,27134,,,,,132,
+19,15to3,threshold_boundary,0.18,exploratory · unstable,-2.0,-1.8375,27120,27133,,,,,145,
+19,15to3,threshold_boundary,0.21,exploratory · unstable,-2.0,-1.8375,27120,27133,,,,,156,
+19,14to7,segmented_corner,0,exploratory,-2.07920174039031,-1.7816269475069553,27114,27137,-2.0882401771755066,-2.0702790669155884,-1.7947860133583122,-1.769832868309352,199,exploratory residual percentiles
+19,14to7,threshold_boundary,0.09,exploratory · unstable,-1.9375,-1.8125,27125,27135,,,,,90,
+19,14to7,threshold_boundary,0.12,exploratory · unstable,-1.925,-1.825,27126,27134,,,,,99,
+19,14to7,threshold_boundary,0.15,exploratory · unstable,-1.925,-1.8375,27126,27133,,,,,140,
+19,14to7,threshold_boundary,0.18,exploratory · unstable,-1.9375,-1.85,27125,27132,,,,,153,
+19,14to7,threshold_boundary,0.21,exploratory · unstable,-2.0125,-1.8625,27119,27131,,,,,156,
