@@ -34,7 +34,7 @@ def page(rows, summary, out):
               for f, (first, _, _) in FAMILIES.items()}
     data = dict(rows=table, summary=cells, traces=traces, first={f: v[0] for f, v in FAMILIES.items()})
     text = Path(__file__).with_name('joint.in').read_text()
-    (out/'index.html').write_text(text.replace('/*data*/', json.dumps(data, allow_nan=False, separators=(',', ':'))))
+    (out/'index.html').write_text(text.replace('/*data*/', json.dumps(data, allow_nan=False, separators=(',', ':'))), encoding='utf-8', newline='\n')
 
 
 def figure(rows, summary, out):
